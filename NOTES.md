@@ -4,6 +4,10 @@ Au fil du projet, pour chaque section : tes choix, ce que tu as essayé, ce qui
 
 ## La maquette
 
+J’ai changé les images afin de pouvoir les utiliser gratuitement et libre de droit afin d’éviter les problèmes liés aux droits à l’image. J’ai également dû créer de nouveaux composants, notamment des cartes contenant des photos accompagnées de courtes descriptions. 
+
+J’ai ajouté des marges dans la maquette Figma afin d’obtenir un meilleur rendu visuel. Enfin, j’ai modifié la page Galerie et la frise chronologique afin d’améliorer leur ergonomie et de rendre la navigation plus agréable.
+
 ## Le HTML
 
 ## Le bilingue
