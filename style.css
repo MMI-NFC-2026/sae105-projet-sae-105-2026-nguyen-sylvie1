@@ -1,0 +1,50 @@
+/* Charte */
+:root {
+  
+  --color-black: #000000;
+  --color-primary: #269beb;
+  --color-secondary: #2bc619;
+  --color-background-default: var(--color-grey-50);
+  --color-background-subtle: var(--color-grey-100);
+  --color-border-accent: #2bc619;
+  --color-border-défaut: var(--color-grey-200);
+  --color-border-strong: var(--color-grey-400);
+  --color-grey-100: #f3f4f6;
+  --color-grey-200: #e5e7eb;
+  --color-grey-400: #9ca3af;
+  --color-grey-50: #f9fafb;
+  --color-grey-600: #4b5563;
+  --color-grey-900: #111827;
+  --color-status-error: #dc2626;
+  --color-status-success: #45ff24;
+  --color-surface-default: var(--color-grey-50);
+  --color-surface-secondary: var(--color-grey-100);
+  --color-text-disabled: var(--color-grey-400);
+  --color-text-primary: #1e1e1e;
+  --color-text-reverse: #ffffff;
+  --color-text-secondary: var(--color-grey-600);
+  
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-2xl: 2.25rem;
+  --font-size-3xl: 2.5rem;
+
+  --spacing-0: 0rem;
+  --spacing-10: 0.625rem;
+  --spacing-14: 0.875rem;
+  --spacing-16: 1rem;
+  --spacing-24: 1.5rem;
+  --spacing-25: 1.5625rem;
+  --spacing-30: 1.875rem;
+  --spacing-40: 2.5rem;
+  --spacing-50: 3.125rem;
+  --spacing-60: 3.75rem;
+  --spacing-80: 5rem;
+  --spacing-160: 10rem;
+  --spacing-190: 11.875rem;
+  
+  --font-family-primary: Plus Jakarta Sans;
+  --font-family-secondary: DM Sans;
+}
