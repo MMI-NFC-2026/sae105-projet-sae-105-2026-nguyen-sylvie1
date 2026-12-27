@@ -1,4 +1,4 @@
-/* Charte */
+﻿/* Charte */
 :root {
   
   --color-black: #000000;
@@ -7,7 +7,7 @@
   --color-background-default: var(--color-grey-50);
   --color-background-subtle: var(--color-grey-100);
   --color-border-accent: #2bc619;
-  --color-border-défaut: var(--color-grey-200);
+  --color-border-dÃ©faut: var(--color-grey-200);
   --color-border-strong: var(--color-grey-400);
   --color-grey-100: #f3f4f6;
   --color-grey-200: #e5e7eb;
@@ -47,4 +47,49 @@
   
   --font-family-primary: Plus Jakarta Sans;
   --font-family-secondary: DM Sans;
+}
+
+header > button {
+  padding: 0.5rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+header > button img {
+  display: block;
+}
+
+#site-menu:popover-open {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 2rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  overflow-y: auto;
+  border: 0;
+  background: var(--color-grey-900);
+  color: var(--color-text-reverse);
+}
+
+#site-menu a {
+  color: inherit;
+  font-family: var(--font-family-primary), sans-serif;
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  text-decoration: none;
+}
+
+#site-menu a:hover,
+#site-menu a:focus-visible {
+  color: var(--color-secondary);
 }
