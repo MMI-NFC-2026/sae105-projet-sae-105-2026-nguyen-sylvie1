@@ -10,6 +10,8 @@ J’ai ajouté des marges dans la maquette Figma afin d’obtenir un meilleur re
 
 ## Le HTML
 
+J’ai intégré les textes, les images et les icônes dans les fichiers HTML. J’ai d’abord commencé par ajouter les balises correspondant au footer et au header. Ensuite, je les ai dupliquées sur toutes les autres pages afin de conserver une structure cohérente sur l’ensemble du site.
+
 ## Le bilingue
 
 ## Le CSS
