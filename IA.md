@@ -16,4 +16,14 @@ Ensuite, j’ai résolu le problème rencontré avec Copilot en activant le mode
 
 J’ai appris à mieux vérifier le rendu final après chaque modification et à formuler des demandes plus précises afin d’obtenir un résultat conforme à mes attentes.
 
+29/12/2026
+
+outils utiliser: codex
+
+J'ai demander à l'ia de analyser la maquette figma et de faire la mise en page de de mon site pour qu'il correspond globalement à ma maquette dans le CSS et dans le Html.
+
+codex m'a modifier mon code CSS et Html, le résultat était plutot bon mais il avait remplacer mes variable par des variables que l'ia à fait lui même. donc je lui est dit de remettre les variables à sont origine. 
+
+j'ai aussi demander de faire des modifications sur les pages par exemple changement de couleur sur les boutons ou des couleurs de texte tout en mentionnant les variable à utiliser
+
 ## Le journal

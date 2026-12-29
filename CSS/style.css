@@ -1,3 +1,58 @@
+:root {
+  --color-black: #000000;
+  --color-primary: #269beb;
+  --color-secondary: #2bc619;
+  --color-background-default: var(--color-grey-50);
+  --color-background-subtle: var(--color-grey-100);
+  --color-border-accent: #2bc619;
+  --color-border-défaut: var(--color-grey-200);
+  --color-border-strong: var(--color-grey-400);
+  --color-grey-100: #f3f4f6;
+  --color-grey-200: #e5e7eb;
+  --color-grey-400: #9ca3af;
+  --color-grey-50: #f9fafb;
+  --color-grey-600: #4b5563;
+  --color-grey-900: #111827;
+  --color-status-error: #dc2626;
+  --color-status-success: #45ff24;
+  --color-surface-default: var(--color-grey-50);
+  --color-surface-secondary: var(--color-grey-100);
+  --color-text-disabled: var(--color-grey-400);
+  --color-text-primary: #1e1e1e;
+  --color-text-reverse: #ffffff;
+  --color-text-secondary: var(--color-grey-600);
+
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --font-size-2xl: 2.25rem;
+  --font-size-3xl: 2.5rem;
+
+  --spacing-0: 0rem;
+  --spacing-10: 0.625rem;
+  --spacing-14: 0.875rem;
+  --spacing-16: 1rem;
+  --spacing-24: 1.5rem;
+  --spacing-25: 1.5625rem;
+  --spacing-30: 1.875rem;
+  --spacing-40: 2.5rem;
+  --spacing-50: 3.125rem;
+  --spacing-60: 3.75rem;
+  --spacing-80: 5rem;
+  --spacing-160: 10rem;
+  --spacing-190: 11.875rem;
+
+  --font-family-primary: Plus Jakarta Sans;
+  --font-family-secondary: DM Sans;
+
+  --content-width: 1120px;
+  --page-gutter: clamp(20px, 6.5vw, 72px);
+  --header-height: 76px;
+  --radius-small: 2px;
+  --shadow-card: 0 2px 10px rgba(17, 24, 39, .08);
+}
+
 @font-face {
   font-family: "Plus Jakarta Sans";
   src: url("../assets/fonts/PlusJakartaSans-Medium.woff2") format("woff2");
@@ -22,65 +77,6 @@
   font-display: swap;
 }
 
-:root {
-  /* Couleurs estimées à partir de la maquette Figma */
-  --color-background: #f3f4f6;
-  --color-surface: #ffffff;
-  --color-text: #202020;
-  --color-blue: #4a98e6;
-  --color-green: #45c532;
-  --color-line: #b6b8bc;
-  --color-white: #ffffff;
-  --color-focus: #164b82;
-  --color-hero-base: #466579;
-  --color-hero-overlay: rgba(15, 34, 49, .28);
-
-  --font-heading: "Plus Jakarta Sans", sans-serif;
-  --font-body: "Plus Jakarta Sans", sans-serif;
-  --font-secondary: "DM Sans", sans-serif;
-  --weight-medium: 500;
-  --weight-bold: 700;
-  --text-xs: .875rem;
-  --text-base: 1rem;
-  --text-lg: 1.25rem;
-  --text-title: clamp(2rem, 5vw, 2.5rem);
-  --text-menu: clamp(1.75rem, 5vw, 2.25rem);
-  --line-body: 1.4;
-  --line-heading: 1.15;
-
-  --space-1: .25rem;
-  --space-2: .5rem;
-  --space-3: .75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --page-gutter: clamp(1.5rem, 6.4vw, 4.5rem);
-  --content-width: 70rem;
-  --reading-width: 48rem;
-  --header-height: 7rem;
-  --header-gap: clamp(2rem, 11vw, 3rem);
-  --menu-icon-size: 2.5rem;
-  --icon-size: 1.5rem;
-  --hero-height: clamp(36rem, 100svh, 42rem);
-  --hero-title-inset: clamp(3rem, 12vw, 6rem);
-  --image-height: clamp(12rem, 45vw, 24rem);
-  --card-gap: var(--space-16);
-  --glossary-rule-width: 13rem;
-  --footer-logo-width: 9rem;
-  --glossary-rule-width: 13rem;
-  --footer-logo-width: 9rem;
-  --radius: 0;
-  --border-width: 1px;
-  --focus-width: 3px;
-  --timeline-top: 3rem;
-  --timeline-bottom: 4rem;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -90,6 +86,53 @@ html {
 }
 
 body {
+  --color-background: var(--color-background-default);
+  --color-surface: var(--color-surface-default);
+  --color-text: var(--color-text-primary);
+  --color-blue: var(--color-primary);
+  --color-green: var(--color-secondary);
+  --color-line: var(--color-border-strong);
+  --color-white: var(--color-text-reverse);
+  --color-focus: var(--color-grey-900);
+  --color-hero-base: var(--color-grey-600);
+  --color-hero-overlay: rgba(15, 34, 49, .28);
+  --font-heading: var(--font-family-primary), sans-serif;
+  --font-body: var(--font-family-primary), sans-serif;
+  --text-base: var(--font-size-md);
+  --text-xs: var(--font-size-sm);
+  --text-lg: var(--font-size-lg);
+  --text-title: clamp(var(--font-size-xl), 5vw, var(--font-size-3xl));
+  --text-menu: clamp(var(--font-size-xl), 5vw, var(--font-size-2xl));
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --line-body: 1.4;
+  --line-heading: 1.15;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: var(--spacing-16);
+  --space-5: 1.25rem;
+  --space-6: var(--spacing-24);
+  --space-8: 2rem;
+  --space-10: var(--spacing-40);
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: var(--spacing-80);
+  --reading-width: 48rem;
+  --header-gap: clamp(2rem, 11vw, 3rem);
+  --menu-icon-size: 2.5rem;
+  --icon-size: 1.5rem;
+  --hero-height: clamp(36rem, 100svh, 42rem);
+  --hero-title-inset: clamp(3rem, 12vw, 6rem);
+  --image-height: clamp(12rem, 45vw, 24rem);
+  --card-gap: var(--space-16);
+  --glossary-rule-width: 13rem;
+  --footer-logo-width: 9rem;
+  --radius: var(--radius-small);
+  --border-width: 1px;
+  --focus-width: 3px;
+  --timeline-top: 3rem;
+  --timeline-bottom: 4rem;
   margin: 0;
   min-width: 20rem;
   background: var(--color-background);
@@ -417,19 +460,75 @@ textarea:focus-visible, summary:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: var(--space-10);
-  padding: var(--space-2) var(--space-5);
-  border: var(--border-width) solid var(--color-blue);
-  border-radius: var(--radius);
-  background: var(--color-surface);
-  color: var(--color-focus);
-  font-size: var(--text-xs);
+  border: var(--border-width) solid var(--color-primary);
+  border-radius: 0;
+  background: var(--color-surface-default);
+  color: var(--color-primary);
+  font-family: var(--font-family-primary), sans-serif;
+  font-size: var(--font-size-md);
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+.link-button {
+  min-height: calc(var(--spacing-16) * 2 + var(--border-width) * 2);
+  padding: var(--spacing-0) var(--spacing-10);
   font-weight: var(--weight-bold);
 }
 
-.link-button:hover, .action-button:hover {
+.action-button {
+  align-self: flex-start;
+  min-height: var(--spacing-40);
+  padding: var(--spacing-10) var(--spacing-24);
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-text-reverse);
+  font-weight: var(--weight-medium);
+}
+
+.link-button.button-accent, .link-button.button-neutral {
+  min-height: calc(var(--spacing-40) + var(--spacing-16) / 4);
+  padding: var(--spacing-10) var(--spacing-25);
+  border-color: var(--color-border-accent);
+  color: var(--color-secondary);
+  font-weight: var(--weight-medium);
+}
+
+.link-button.button-neutral {
+  color: var(--color-text-primary);
+}
+
+.link-button:hover {
+  background: var(--color-background-subtle);
+}
+
+.action-button:hover {
   background: var(--color-focus);
-  color: var(--color-white);
+  border-color: var(--color-focus);
+}
+
+.link-button:focus-visible, .action-button:focus-visible {
+  outline: var(--focus-width) solid var(--color-primary);
+  outline-offset: var(--spacing-10);
+}
+
+.link-button:active {
+  background: var(--color-background-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.action-button:active {
+  background: var(--color-focus);
+}
+
+.link-button:disabled, .action-button:disabled {
+  background: var(--color-surface-secondary);
+  border-color: var(--color-text-disabled);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
 }
 
 .article-heading {
