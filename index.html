@@ -1,21 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/style.css">
-    <title>page-d'accueil</title>
-</head>
-<body class="site-page">
-    <header class="site-header">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        <title>page-d'accueil</title>
+    </head>
+    <body class="site-page">
+        <header class="site-header">
             <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
                 <img src="assets/icones/menu.svg" alt="">
             </button>
             <a class="site-logo" href="index.html">Urbainova</a>
             <span class="header-spacer" aria-hidden="true"></span>
-    </header>
-    <nav id="site-menu" popover aria-label="Navigation principale">
-        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </header>
+        <nav id="site-menu" popover aria-label="Navigation principale">
+            <div class="menu-heading">
+                <span>MENU</span>
+                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="assets/icones/x.svg" alt=""></button>
+            </div>
             <a href="index.html">Accueil</a>
             <details class="menu-dropdown">
                 <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
@@ -39,91 +42,91 @@
             <a href="contact.html">Contact</a>
             <a href="glossaire.html">Glossaire</a>
         </nav>
-    <main class="page-main">
-        <section class="home-hero">
-            <img src="media/image-accueil.webp" alt="">
-            <div class="home-hero-content">
-                <h1>Les villes automatisées</h1>
-            </div>
-        </section>
-        <section class="home-intro">
-            <p>Nous présenterons le futur antérieur à travers l’automatisation des espaces urbains, afin d’imaginer comment les nouvelles technologies, comme l’intelligence artificielle et les transports autonomes, auront transformé notre quotidien.</p>
+        <main class="page-main">
+            <section class="home-hero">
+                <img src="media/image-accueil.webp" alt="">
+                <div class="home-hero-content">
+                    <h1>Les villes automatisées</h1>
+                </div>
+            </section>
+            <section class="home-intro">
+                <p>Nous présenterons le futur antérieur à travers l’automatisation des espaces urbains, afin d’imaginer comment les nouvelles technologies, comme l’intelligence artificielle et les transports autonomes, auront transformé notre quotidien.</p>
                 <p>L’objectif est de découvrir le fonctionnement de ces environnements connectés, leurs avantages pour l’environnement et la qualité de vie, mais aussi leurs limites, notamment en matière de sécurité et de protection des données personnelles. À travers ce site, nous souhaitons explorer les possibilités du futur et réfléchir à la place que la technologie aura occupée dans la construction des villes de demain.</p>
-            <img class="image-illustration" src="media/image-accueil2.webp" alt="">
-        </section>
-        <section class="home-article-list">
-            <article class="home-card">
-                <img src="media/image-accueil3.webp" alt="">
-                <div class="home-card-content">
+                <img class="image-illustration" src="media/image-accueil2.webp" alt="">
+            </section>
+            <section class="home-article-list">
+                <article class="home-card">
                     <h2>La vision d’une ville automatisée</h2>
-                    <p>Et si votre ville pouvait penser et agir toute seule ? Découvrez comment l’intelligence artificielle et les technologies intelligentes pourraient transformer notre quotidien.</p>
-                    <a class="link-button" href="article-ville-automatisé.html">Lire l'article</a>
-                </div>
-            </article>
-            <article class="home-card">
-                <img src="media/image-accueil4.webp" alt="">
-                <div class="home-card-content">
-                    <h2>L’évolution des villes dans le futur</h2>
-                    <p>Des transports autonomes aux services intelligents, à quoi ressemblera notre vie en 2050 ? Explorez les changements qui pourraient révolutionner nos villes.</p>
-                    <a class="link-button" href="article-ville-futur.html">Lire l'article</a>
-                </div>
-            </article>
-            <article class="home-card">
-                <img src="media/image-accueil5.webp" alt="">
-                <div class="home-card-content">
-                    <h2>Les villes du futur : progrès ou danger ?</h2>
-                    <p>Un monde plus intelligent est-il forcément un monde meilleur ? Entre progrès, surveillance et sécurité, découvrez les grands défis qui nous attendent.</p>
-                    <a class="link-button" href="article-question-ville-automatisé.html">Lire l'article</a>
-                </div>
-            </article>
-            <article class="home-card">
-                <img src="media/image-accueil6.webp" alt="">
-                <div class="home-card-content">
-                    <h2>L’inspiration des villes automatisées</h2>
-                    <p>Et si les villes de science-fiction devenaient réalité ? Découvrez comment les œuvres imaginaires nous alertent sur les dangers possibles du futur.</p>
-                    <a class="link-button" href="articlefilm.html">Lire l'article</a>
-                </div>
-            </article>
-            <article class="home-card">
-                <img src="media/image-accueil7.webp" alt="">
-                <div class="home-card-content">
-                    <h2>Les villes automatisées dans la littérature</h2>
-                    <p>La technologie nous rend-elle plus libres ou plus dépendants ? Plongez dans l’univers de Neuromancien.</p>
-                    <a class="link-button" href="articlelivre.html">Lire l'article</a>
-                </div>
-            </article>
-        </section>
-    </main>
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <h2 class="footer-brand">Urbainova</h2>
-            <div class="footer-columns">
-                <section class="footer-column">
-                    <h2><a href="contact.html">Contact</a></h2>
-                    <p>sylvie.nguyen018@gmail.com</p>
-                    <p>+33 6 21 75 88 68</p>
-                </section>
-                <section class="footer-column">
-                    <h2>Réseaux sociaux</h2>
-                    <div class="footer-socials">
-                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
-                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
-                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
-                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                    <img src="media/image-accueil3.webp" alt="">
+                    <div class="home-card-content">
+                        <p>Et si votre ville pouvait penser et agir toute seule ? Découvrez comment l’intelligence artificielle et les technologies intelligentes pourraient transformer notre quotidien.</p>
+                        <a class="link-button" href="article-ville-automatisé.html">Lire l'article</a>
                     </div>
-                </section>
-                <section class="footer-column">
-                    <h2><a href="about.html">À propos</a></h2>
-                    <p>Nguyen Sylvie</p>
-                    <p>BUT MMI, 1re année</p>
-                </section>
+                </article>
+                <article class="home-card">
+                    <h2>L’évolution des villes dans le futur</h2>
+                    <img src="media/image-accueil4.webp" alt="">
+                    <div class="home-card-content">
+                        <p>Des transports autonomes aux services intelligents, à quoi ressemblera notre vie en 2050 ? Explorez les changements qui pourraient révolutionner nos villes.</p>
+                        <a class="link-button" href="article-ville-futur.html">Lire l'article</a>
+                    </div>
+                </article>
+                <article class="home-card">
+                    <h2>Les villes du futur : progrès ou danger ?</h2>
+                    <img src="media/image-accueil5.webp" alt="">
+                    <div class="home-card-content">
+                        <p>Un monde plus intelligent est-il forcément un monde meilleur ? Entre progrès, surveillance et sécurité, découvrez les grands défis qui nous attendent.</p>
+                        <a class="link-button" href="article-question-ville-automatisé.html">Lire l'article</a>
+                    </div>
+                </article>
+                <article class="home-card">
+                    <h2>L’inspiration des villes automatisées</h2>
+                    <img src="media/image-accueil6.webp" alt="">
+                    <div class="home-card-content">
+                        <p>Et si les villes de science-fiction devenaient réalité ? Découvrez comment les œuvres imaginaires nous alertent sur les dangers possibles du futur.</p>
+                        <a class="link-button" href="articlefilm.html">Lire l'article</a>
+                    </div>
+                </article>
+                <article class="home-card">
+                    <h2>Les villes automatisées dans la littérature</h2>
+                    <img src="media/image-accueil7.webp" alt="">
+                    <div class="home-card-content">
+                        <p>La technologie nous rend-elle plus libres ou plus dépendants ? Plongez dans l’univers de Neuromancien.</p>
+                        <a class="link-button" href="articlelivre.html">Lire l'article</a>
+                    </div>
+                </article>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <h2 class="footer-brand">Urbainova</h2>
+                <div class="footer-columns">
+                    <section class="footer-column">
+                        <h2><a href="contact.html">Contact</a></h2>
+                        <p>sylvie.nguyen018@gmail.com</p>
+                        <p>+33 6 21 75 88 68</p>
+                    </section>
+                    <section class="footer-column">
+                        <h2>Réseaux sociaux</h2>
+                        <div class="footer-socials">
+                            <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                            <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                            <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                            <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                        </div>
+                    </section>
+                    <section class="footer-column">
+                        <h2><a href="about.html">À propos</a></h2>
+                        <p>Nguyen Sylvie</p>
+                        <p>BUT MMI, 1re année</p>
+                    </section>
+                </div>
+                <div class="footer-logos">
+                    <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                    <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
+                </div>
+                <p class="footer-copyright">©2027 Nguyen Sylvie</p>
             </div>
-            <div class="footer-logos">
-                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
-                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
-            </div>
-            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
-        </div>
-    </footer>
-</body>
+        </footer>
+    </body>
 </html>

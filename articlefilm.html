@@ -1,21 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/style.css">
-    <title>Document</title>
-</head>
-<body class="site-page">
-    <header class="site-header">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        <title>Document</title>
+    </head>
+    <body class="site-page">
+        <header class="site-header">
             <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
                 <img src="assets/icones/menu.svg" alt="">
             </button>
             <a class="site-logo" href="index.html">Urbainova</a>
             <span class="header-spacer" aria-hidden="true"></span>
-    </header>
-    <nav id="site-menu" popover aria-label="Navigation principale">
-        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </header>
+        <nav id="site-menu" popover aria-label="Navigation principale">
+            <div class="menu-heading">
+                <span>MENU</span>
+                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="assets/icones/x.svg" alt=""></button>
+            </div>
             <a href="index.html">Accueil</a>
             <details class="menu-dropdown">
                 <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
@@ -39,58 +42,58 @@
             <a href="contact.html">Contact</a>
             <a href="glossaire.html">Glossaire</a>
         </nav>
-    <main class="page-main">
-        <article class="article-page">
-            <header class="article-heading">
-                <h1 class="page-title">L’inspiration des villes automatisées</h1>
-            </header>
-            <div class="article-copy">
-                <img class="image-article" src="media/image-article4.webp" alt="">
-                <p>L’idée des villes automatisées ne vient pas de nulle part. Les films et les séries de science-fiction ont souvent imaginé à quoi pourraient ressembler les villes du futur. C’est notamment le cas du film Blade Runner 2049, qui présente une vision dystopique des villes de demain.</p>
-                <p>Dans le film, la ville est immense, dense, sombre et marquée par la pollution. Cette représentation nous amène à réfléchir aux défis des villes automatisées.</p>
-                <p>En effet, l’automatisation peut contribuer à réduire les embouteillages, à optimiser les transports et à mieux gérer les ressources. Cependant, la technologie ne suffit pas à résoudre tous les problèmes, comme la pollution, la surpopulation ou les inégalités sociales.</p>
-                <p>Le film montre également que les intelligences artificielles et les hologrammes occupent une place importante dans la vie quotidienne des personnages. Dans les villes automatisées, les assistants virtuels, les robots et les services intelligents peuvent faciliter la vie des habitants.</p>
-                <p>Toutefois, leur développement soulève aussi des questions concernant la surveillance, la solitude et la place des relations humaines dans une société de plus en plus connectée.</p>
-                <p>Ainsi, Blade Runner 2049 nous rappelle que le progrès technologique ne garantit pas nécessairement une meilleure qualité de vie. L’enjeu est donc de concevoir des villes intelligentes qui soient non seulement performantes, mais aussi écologiques, équitables et adaptées aux besoins des habitants.</p>
-                <video controls class="article-video"></video>
+        <main class="page-main">
+            <article class="article-page">
+                <header class="article-heading">
+                    <h1 class="page-title">L’inspiration des villes automatisées</h1>
+                </header>
+                <div class="article-copy">
+                    <img class="image-article" src="media/image-article4.webp" alt="">
+                    <p>L’idée des villes automatisées ne vient pas de nulle part. Les films et les séries de science-fiction ont souvent imaginé à quoi pourraient ressembler les villes du futur. C’est notamment le cas du film Blade Runner 2049, qui présente une vision dystopique des villes de demain.</p>
+                    <p>Dans le film, la ville est immense, dense, sombre et marquée par la pollution. Cette représentation nous amène à réfléchir aux défis des villes automatisées.</p>
+                    <p>En effet, l’automatisation peut contribuer à réduire les embouteillages, à optimiser les transports et à mieux gérer les ressources. Cependant, la technologie ne suffit pas à résoudre tous les problèmes, comme la pollution, la surpopulation ou les inégalités sociales.</p>
+                    <p>Le film montre également que les intelligences artificielles et les hologrammes occupent une place importante dans la vie quotidienne des personnages. Dans les villes automatisées, les assistants virtuels, les robots et les services intelligents peuvent faciliter la vie des habitants.</p>
+                    <p>Toutefois, leur développement soulève aussi des questions concernant la surveillance, la solitude et la place des relations humaines dans une société de plus en plus connectée.</p>
+                    <p>Ainsi, Blade Runner 2049 nous rappelle que le progrès technologique ne garantit pas nécessairement une meilleure qualité de vie. L’enjeu est donc de concevoir des villes intelligentes qui soient non seulement performantes, mais aussi écologiques, équitables et adaptées aux besoins des habitants.</p>
+                    <video controls class="article-video"></video>
+                </div>
+                <p class="article-author">Par Sylvie NGUYEN, publié le 18 octobre 2026</p>
+                <div class="article-cta">
+                    <p>Voir d’autres films de science-fiction ?</p>
+                    <a class="link-button" href="galerie.html">Voir la galerie</a>
+                </div>
+            </article>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <h2 class="footer-brand">Urbainova</h2>
+                <div class="footer-columns">
+                    <section class="footer-column">
+                        <h2><a href="contact.html">Contact</a></h2>
+                        <p>sylvie.nguyen018@gmail.com</p>
+                        <p>+33 6 21 75 88 68</p>
+                    </section>
+                    <section class="footer-column">
+                        <h2>Réseaux sociaux</h2>
+                        <div class="footer-socials">
+                            <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                            <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                            <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                            <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                        </div>
+                    </section>
+                    <section class="footer-column">
+                        <h2><a href="about.html">À propos</a></h2>
+                        <p>Nguyen Sylvie</p>
+                        <p>BUT MMI, 1re année</p>
+                    </section>
+                </div>
+                <div class="footer-logos">
+                    <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                    <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
+                </div>
+                <p class="footer-copyright">©2027 Nguyen Sylvie</p>
             </div>
-            <p class="article-author">Par Sylvie NGUYEN, publié le 18 octobre 2026</p>
-            <div class="article-cta">
-                <p>Voir d’autres films de science-fiction ?</p>
-                <a class="link-button" href="galerie.html">Voir la galerie</a>
-            </div>
-        </article>
-    </main>
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <h2 class="footer-brand">Urbainova</h2>
-            <div class="footer-columns">
-                <section class="footer-column">
-                    <h2><a href="contact.html">Contact</a></h2>
-                    <p>sylvie.nguyen018@gmail.com</p>
-                    <p>+33 6 21 75 88 68</p>
-                </section>
-                <section class="footer-column">
-                    <h2>Réseaux sociaux</h2>
-                    <div class="footer-socials">
-                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
-                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
-                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
-                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
-                    </div>
-                </section>
-                <section class="footer-column">
-                    <h2><a href="about.html">À propos</a></h2>
-                    <p>Nguyen Sylvie</p>
-                    <p>BUT MMI, 1re année</p>
-                </section>
-            </div>
-            <div class="footer-logos">
-                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
-                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
-            </div>
-            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
-        </div>
-    </footer>
-</body>
+        </footer>
+    </body>
 </html>

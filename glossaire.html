@@ -1,21 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/style.css">
-    <title>glossaire</title>
-</head>
-<body class="site-page">
-    <header class="site-header">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        <title>glossaire</title>
+    </head>
+    <body class="site-page">
+        <header class="site-header">
             <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
                 <img src="assets/icones/menu.svg" alt="">
             </button>
             <a class="site-logo" href="index.html">Urbainova</a>
             <span class="header-spacer" aria-hidden="true"></span>
-    </header>
-    <nav id="site-menu" popover aria-label="Navigation principale">
-        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </header>
+        <nav id="site-menu" popover aria-label="Navigation principale">
+            <div class="menu-heading">
+                <span>MENU</span>
+                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu"><img src="assets/icones/x.svg" alt=""></button>
+            </div>
             <a href="index.html">Accueil</a>
             <details class="menu-dropdown">
                 <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
@@ -39,49 +42,49 @@
             <a href="contact.html">Contact</a>
             <a href="glossaire.html">Glossaire</a>
         </nav>
-    <main class="page-main page-content glossary-page">
-        <h1 class="page-title">Glossaire</h1>
-        <section class="glossary-list">
-            <p class="glossary-entry">Algorithmes : suite finie, ordonnée et non ambiguë d'instructions ou de règles à suivre pour résoudre un problème ou obtenir un résultat précis</p>
-            <p class="glossary-entry">Centraliser : réunir des éléments, des informations, des services ou des pouvoirs dans un même lieu ou sous une direction unique</p>
-            <p class="glossary-entry">Cyberattaque : une action malveillante qui vise à endommager, perturber, voler des données ou prendre le contrôle de systèmes informatiques, de réseaux ou d'appareils connectés</p>
-            <p class="glossary-entry">Cybersécurité : l'ensemble des technologies, des processus, des règles et des compétences conçus pour protéger les ordinateurs, les réseaux, les programmes et les données contre les attaques, les dommages ou les accès non autorisés</p>
-            <p class="glossary-entry">Dystopique : récit de fiction décrivant une société imaginaire sombre, hostile et oppressive, dont il est impossible de s’échapper</p>
-            <p class="glossary-entry">Infrastructures : l'ensemble des installations, des ouvrages ou des réseaux interconnectés qui servent de base au fonctionnement d'une société, d'un territoire ou d'une activité</p>
-            <p class="glossary-entry">Simuler : imiter, feindre ou représenter artificiellement une situation, un état ou un processus</p>
-            <p class="glossary-entry">Urbains : qualifie tout ce qui appartient ou se rapporte à la ville, par opposition au rural</p>
-        </section>
-    </main>
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <h2 class="footer-brand">Urbainova</h2>
-            <div class="footer-columns">
-                <section class="footer-column">
-                    <h2><a href="contact.html">Contact</a></h2>
-                    <p>sylvie.nguyen018@gmail.com</p>
-                    <p>+33 6 21 75 88 68</p>
-                </section>
-                <section class="footer-column">
-                    <h2>Réseaux sociaux</h2>
-                    <div class="footer-socials">
-                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
-                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
-                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
-                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
-                    </div>
-                </section>
-                <section class="footer-column">
-                    <h2><a href="about.html">À propos</a></h2>
-                    <p>Nguyen Sylvie</p>
-                    <p>BUT MMI, 1re année</p>
-                </section>
+        <main class="page-main page-content glossary-page">
+            <h1 class="page-title">Glossaire</h1>
+            <section class="glossary-list">
+                <p class="glossary-entry">Algorithmes : suite finie, ordonnée et non ambiguë d'instructions ou de règles à suivre pour résoudre un problème ou obtenir un résultat précis</p>
+                <p class="glossary-entry">Centraliser : réunir des éléments, des informations, des services ou des pouvoirs dans un même lieu ou sous une direction unique</p>
+                <p class="glossary-entry">Cyberattaque : une action malveillante qui vise à endommager, perturber, voler des données ou prendre le contrôle de systèmes informatiques, de réseaux ou d'appareils connectés</p>
+                <p class="glossary-entry">Cybersécurité : l'ensemble des technologies, des processus, des règles et des compétences conçus pour protéger les ordinateurs, les réseaux, les programmes et les données contre les attaques, les dommages ou les accès non autorisés</p>
+                <p class="glossary-entry">Dystopique : récit de fiction décrivant une société imaginaire sombre, hostile et oppressive, dont il est impossible de s’échapper</p>
+                <p class="glossary-entry">Infrastructures : l'ensemble des installations, des ouvrages ou des réseaux interconnectés qui servent de base au fonctionnement d'une société, d'un territoire ou d'une activité</p>
+                <p class="glossary-entry">Simuler : imiter, feindre ou représenter artificiellement une situation, un état ou un processus</p>
+                <p class="glossary-entry">Urbains : qualifie tout ce qui appartient ou se rapporte à la ville, par opposition au rural</p>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <h2 class="footer-brand">Urbainova</h2>
+                <div class="footer-columns">
+                    <section class="footer-column">
+                        <h2><a href="contact.html">Contact</a></h2>
+                        <p>sylvie.nguyen018@gmail.com</p>
+                        <p>+33 6 21 75 88 68</p>
+                    </section>
+                    <section class="footer-column">
+                        <h2>Réseaux sociaux</h2>
+                        <div class="footer-socials">
+                            <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                            <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                            <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                            <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                        </div>
+                    </section>
+                    <section class="footer-column">
+                        <h2><a href="about.html">À propos</a></h2>
+                        <p>Nguyen Sylvie</p>
+                        <p>BUT MMI, 1re année</p>
+                    </section>
+                </div>
+                <div class="footer-logos">
+                    <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                    <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
+                </div>
+                <p class="footer-copyright">©2027 Nguyen Sylvie</p>
             </div>
-            <div class="footer-logos">
-                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
-                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
-            </div>
-            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
-        </div>
-    </footer>
-</body>
+        </footer>
+    </body>
 </html>
