@@ -1,70 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
     <title>Document</title>
 </head>
-<body>
-    <header>
-        <button type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
-            <img src="assets/icones/menu.svg" alt="">
-        </button>
-        <p>Urbainova</p>
+<body class="site-page">
+    <header class="site-header">
+            <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
+                <img src="assets/icones/menu.svg" alt="">
+            </button>
+            <a class="site-logo" href="index.html">Urbainova</a>
+            <span class="header-spacer" aria-hidden="true"></span>
     </header>
     <nav id="site-menu" popover aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <details class="menu-dropdown">
-            <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
-                <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
-                <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
-                <a href="articlefilm.html">L’inspiration des villes automatisées</a>
-                <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+            <a href="index.html">Accueil</a>
+            <details class="menu-dropdown">
+                <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
+                    <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
+                    <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
+                    <a href="articlefilm.html">L’inspiration des villes automatisées</a>
+                    <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="galerie.html">Galerie</a>
+                    <a href="frise.html">Inventions futures</a>
+                </div>
+            </details>
+            <a href="autre-projet.html">Autre projet</a>
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="glossaire.html">Glossaire</a>
+        </nav>
+    <main class="page-main">
+        <article class="article-page">
+            <header class="article-heading">
+                <h1 class="page-title">L’inspiration des villes automatisées</h1>
+            </header>
+            <div class="article-copy">
+                <img class="image-article" src="media/image-article4.webp" alt="">
+                <p>L’idée des villes automatisées ne vient pas de nulle part. Les films et les séries de science-fiction ont souvent imaginé à quoi pourraient ressembler les villes du futur. C’est notamment le cas du film Blade Runner 2049, qui présente une vision dystopique des villes de demain.</p>
+                <p>Dans le film, la ville est immense, dense, sombre et marquée par la pollution. Cette représentation nous amène à réfléchir aux défis des villes automatisées.</p>
+                <p>En effet, l’automatisation peut contribuer à réduire les embouteillages, à optimiser les transports et à mieux gérer les ressources. Cependant, la technologie ne suffit pas à résoudre tous les problèmes, comme la pollution, la surpopulation ou les inégalités sociales.</p>
+                <p>Le film montre également que les intelligences artificielles et les hologrammes occupent une place importante dans la vie quotidienne des personnages. Dans les villes automatisées, les assistants virtuels, les robots et les services intelligents peuvent faciliter la vie des habitants.</p>
+                <p>Toutefois, leur développement soulève aussi des questions concernant la surveillance, la solitude et la place des relations humaines dans une société de plus en plus connectée.</p>
+                <p>Ainsi, Blade Runner 2049 nous rappelle que le progrès technologique ne garantit pas nécessairement une meilleure qualité de vie. L’enjeu est donc de concevoir des villes intelligentes qui soient non seulement performantes, mais aussi écologiques, équitables et adaptées aux besoins des habitants.</p>
+                <video controls class="article-video"></video>
             </div>
-        </details>
-        <details class="menu-dropdown">
-            <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="galerie.html">Galerie</a>
-                <a href="frise.html">Inventions futures</a>
+            <p class="article-author">Par Sylvie NGUYEN, publié le 18 octobre 2026</p>
+            <div class="article-cta">
+                <p>Voir d’autres films de science-fiction ?</p>
+                <a class="link-button" href="galerie.html">Voir la galerie</a>
             </div>
-        </details>
-        <a href="autre-projet.html">Autre projet</a>
-        <a href="about.html">À propos</a>
-        <a href="contact.html">Contact</a>
-        <a href="glossaire.html">Glossaire</a>
-    </nav>
-    <h1>L’inspiration des villes automatisées</h1>
-    <img src="media/image-article4.webp" alt="">
-    <p>L’idée des villes automatisées ne vient pas de nulle part. Les films et les séries de science-fiction ont souvent imaginé à quoi pourraient ressembler les villes du futur. C’est notamment le cas du film Blade Runner 2049, qui présente une vision dystopique des villes de demain.</p>
-    <p>Dans le film, la ville est immense, dense, sombre et marquée par la pollution. Cette représentation nous amène à réfléchir aux défis des villes automatisées.</p>
-    <p>En effet, l’automatisation peut contribuer à réduire les embouteillages, à optimiser les transports et à mieux gérer les ressources. Cependant, la technologie ne suffit pas à résoudre tous les problèmes, comme la pollution, la surpopulation ou les inégalités sociales.</p>
-    <p>Le film montre également que les intelligences artificielles et les hologrammes occupent une place importante dans la vie quotidienne des personnages. Dans les villes automatisées, les assistants virtuels, les robots et les services intelligents peuvent faciliter la vie des habitants.</p>
-    <p>Toutefois, leur développement soulève aussi des questions concernant la surveillance, la solitude et la place des relations humaines dans une société de plus en plus connectée.</p>
-    <p>Ainsi, Blade Runner 2049 nous rappelle que le progrès technologique ne garantit pas nécessairement une meilleure qualité de vie. L’enjeu est donc de concevoir des villes intelligentes qui soient non seulement performantes, mais aussi écologiques, équitables et adaptées aux besoins des habitants.</p>
-    <video src=""></video>
-    <p>Par Sylvie NGUYEN, publié le 18 octobre 2026</p>
-    <p>Voir d’autres films de science-fiction ?</p>
-    <button type="button" onclick="window.location.href='galerie.html'">Voir la galerie</button>
-    <footer>
-        <h2>Urbainova</h2>
-        <h3><a href="contact.html">Contact</a></h3>
-        <p>sylvie.nguyen018@gmail.com</p>
-        <p>+33 6 21 75 88 68</p>
-        <h3>Réseaux sociaux</h3>
-                <img src="assets/icones/brand-facebook.svg" alt="">
-                <img src="assets/icones/brand-tiktok.svg" alt="">
-                <img src="assets/icones/instagram-logo.svg" alt="">
-                <img src="assets/icones/linkedin-logo.svg" alt="">
-        <h3><a href="about.html">À propos</a></h3>
-        <p>Nguyen Sylvie</p>
-        <p>BUT MMI, 1re année</p>
-        <img src="media/iut-nfc-logo-20251.webp" alt="">
-        <img src="media/logoblancbutmmi1.webp" alt="logo mmi">
-        <p>©2027 Nguyen Sylvie</p>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <h2 class="footer-brand">Urbainova</h2>
+            <div class="footer-columns">
+                <section class="footer-column">
+                    <h2><a href="contact.html">Contact</a></h2>
+                    <p>sylvie.nguyen018@gmail.com</p>
+                    <p>+33 6 21 75 88 68</p>
+                </section>
+                <section class="footer-column">
+                    <h2>Réseaux sociaux</h2>
+                    <div class="footer-socials">
+                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                    </div>
+                </section>
+                <section class="footer-column">
+                    <h2><a href="about.html">À propos</a></h2>
+                    <p>Nguyen Sylvie</p>
+                    <p>BUT MMI, 1re année</p>
+                </section>
+            </div>
+            <div class="footer-logos">
+                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
+            </div>
+            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
+        </div>
     </footer>
 </body>
 </html>

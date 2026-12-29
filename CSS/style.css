@@ -1,4 +1,28 @@
-﻿/* Charte */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../assets/fonts/PlusJakartaSans-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../assets/fonts/PlusJakartaSans-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../assets/fonts/DMSans_18pt-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+
 :root {
   
   --color-black: #000000;
@@ -7,7 +31,7 @@
   --color-background-default: var(--color-grey-50);
   --color-background-subtle: var(--color-grey-100);
   --color-border-accent: #2bc619;
-  --color-border-dÃ©faut: var(--color-grey-200);
+  --color-border-default: var(--color-grey-200);
   --color-border-strong: var(--color-grey-400);
   --color-grey-100: #f3f4f6;
   --color-grey-200: #e5e7eb;
@@ -45,8 +69,8 @@
   --spacing-160: 10rem;
   --spacing-190: 11.875rem;
   
-  --font-family-primary: Plus Jakarta Sans;
-  --font-family-secondary: DM Sans;
+  --font-family-primary: "Plus Jakarta Sans", sans-serif;
+  --font-family-secondary: "DM Sans", sans-serif;
 
   --content-width: 1120px;
   --page-gutter: clamp(20px, 6.5vw, 72px);
@@ -55,7 +79,7 @@
   --shadow-card: 0 2px 10px rgba(17, 24, 39, .08);
 }
 
-/* 2. RESET / BASE */
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -77,9 +101,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 .page-main { width: 100%; flex: 1; }
 .container { width: min(var(--content-width), calc(100% - 2 * var(--page-gutter))); margin-inline: auto; }
 
-/* 3. HEADER COMMUN
-   HTML : <header class="site-header"><button class="menu-toggle">...</button>
-          <a class="site-logo">Urbainova</a></header> */
+
 .site-header {
   height: var(--header-height);
   width: 100%;
@@ -121,10 +143,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 }
 .header-spacer { grid-column: 3; }
 
-/* 4. MENU PLEIN ÉCRAN
-   HTML : <nav class="menu-overlay"><div class="menu-top">...</div>
-          <div class="menu-links">...</div><div class="menu-language">...</div></nav>
-   Ajouter .is-open avec JS pour afficher le menu. */
+
 .menu-overlay {
   position: fixed;
   inset: 0;
@@ -189,7 +208,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 }
 .menu-language a + a { border-left: 1px solid var(--color-primary); }
 
-/* 5. TITRES / TEXTE DES PAGES */
+
 .page-content {
   width: min(100%, 1120px);
   margin-inline: auto;
@@ -236,9 +255,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
   margin: 28px 0 22px;
 }
 
-/* 6. IMAGES
-   Les images d'articles sont panoramiques ; la galerie et les vignettes
-   utilisent object-fit: cover. */
+
 .image-wide {
   width: 100%;
   aspect-ratio: 16 / 5;
@@ -267,8 +284,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
   margin: 22px auto;
 }
 
-/* 7. ACCUEIL — page 1
-   HTML : .home-hero, .home-intro, .home-article-list, .home-card */
+
 .home-hero {
   position: relative;
   width: 100%;
@@ -360,9 +376,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 .link-button--green { border-color: var(--color-secondary); color: var(--color-secondary); }
 .link-button--green:hover { background: var(--color-secondary); color: #fff; }
 
-/* 8. PAGES ARTICLES — pages 3 à 7
-   HTML : <main class="article-page"><header class="article-heading">...</header>
-          <div class="article-copy">...</div><img class="image-article">...</main> */
+
 .article-page {
   width: min(100%, 1120px);
   margin: 0 auto;
@@ -479,7 +493,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
   font-size: .82rem;
 }
 
-/* 11. GLOSSAIRE — page 10 */
+
 .glossary-page { padding-bottom: 42px; }
 .glossary-page .page-title {
   display: inline-block;
@@ -503,7 +517,6 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 }
 .glossary-entry strong { font-weight: 800; }
 
-/* 12. AUTRE PROJET — page 11 */
 .projects-page { padding-bottom: 45px; }
 .projects-page .page-title { margin-bottom: 28px; }
 .project-list { display: flex; flex-direction: column; gap: 0; }
@@ -528,7 +541,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
   font-size: .88rem;
 }
 
-/* 13. À PROPOS — page 12 */
+
 .about-page { padding-bottom: 45px; }
 .about-profile {
   display: grid;
@@ -544,7 +557,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 .about-page .section-title { margin-top: 26px; }
 .about-page .body-copy { line-height: 1.6; }
 
-/* 14. CONTACT — page 13 */
+
 .contact-page { padding-bottom: 48px; }
 .contact-details { margin: 18px 0 28px; }
 .contact-detail { margin-bottom: 18px; }
@@ -592,7 +605,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-family: var(--font-family-pr
 }
 .contact-form button:hover { background: var(--color-secondary); color: #fff; }
 
-/* 15. FOOTER COMMUN — visible en bas des pages 1 et 3 à 13 */
+
 .site-footer {
   width: 100%;
   background: var(--color-primary);
@@ -819,5 +832,121 @@ header > button img {
   #site-menu .menu-dropdown summary img,
   #site-menu .menu-dropdown::details-content {
     transition-duration: 0.01ms;
+  }
+}
+
+.site-header .menu-toggle {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-header .menu-toggle img {
+  width: 32px;
+  height: 32px;
+}
+
+#site-menu:popover-open {
+  justify-content: flex-start;
+  padding: 1.5rem var(--page-gutter) 2rem;
+  text-align: center;
+}
+
+#site-menu .menu-dismiss {
+  align-self: flex-end;
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#site-menu .menu-dropdown-links {
+  padding: .75rem 0;
+}
+
+#site-menu .menu-dropdown summary {
+  justify-content: center;
+}
+
+.footer-socials {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-socials img,
+.contact-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-socials img {
+  filter: brightness(0) invert(1);
+}
+
+.contact-detail .contact-icon {
+  display: inline-block;
+  margin: 4px 8px 4px 0;
+  vertical-align: middle;
+}
+
+.contact-detail p {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field .text-small-regular {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.article-video {
+  width: 100%;
+  max-width: 720px;
+}
+
+.timeline-item {
+  clip-path: none;
+  padding: 10px 10px 10px clamp(10px, 2vw, 22px);
+}
+
+.timeline-text h3 {
+  line-height: 1.3;
+}
+
+.project-row {
+  border-bottom-color: var(--color-border-default);
+}
+
+.home-card,
+.gallery-card {
+  min-width: 0;
+}
+
+.home-card-content,
+.gallery-card-content {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .site-header .menu-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .timeline-item {
+    padding: 8px;
   }
 }

@@ -1,92 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
     <title>Contact</title>
 </head>
-<body>
-    <header>
-        <button type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
-            <img src="assets/icones/menu.svg" alt="">
-        </button>
-        <p>Urbainova</p>
+<body class="site-page">
+    <header class="site-header">
+            <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
+                <img src="assets/icones/menu.svg" alt="">
+            </button>
+            <a class="site-logo" href="index.html">Urbainova</a>
+            <span class="header-spacer" aria-hidden="true"></span>
     </header>
     <nav id="site-menu" popover aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <details class="menu-dropdown">
-            <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
-                <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
-                <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
-                <a href="articlefilm.html">L’inspiration des villes automatisées</a>
-                <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+            <a href="index.html">Accueil</a>
+            <details class="menu-dropdown">
+                <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
+                    <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
+                    <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
+                    <a href="articlefilm.html">L’inspiration des villes automatisées</a>
+                    <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="galerie.html">Galerie</a>
+                    <a href="frise.html">Inventions futures</a>
+                </div>
+            </details>
+            <a href="autre-projet.html">Autre projet</a>
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="glossaire.html">Glossaire</a>
+        </nav>
+    <main class="page-main page-content contact-page">
+        <h1 class="page-title">Contact</h1>
+        <div class="contact-details">
+            <section class="contact-detail">
+                <h2>E-mail</h2>
+                <img class="contact-icon" src="assets/icones/mail.svg" alt="">
+                <p><a href="mailto:sylvie.nguyen018@gmail.com">sylvie.nguyen018@gmail.com</a></p>
+            </section>
+            <section class="contact-detail">
+                <h2>Numéro</h2>
+                <img class="contact-icon" src="assets/icones/phone.svg" alt="">
+                <p><a href="tel:+33621756888">+33 6 21 75 68 88</a></p>
+            </section>
+            <section class="contact-detail">
+                <h2>Réseaux sociaux</h2>
+                <img class="contact-icon" src="assets/icones/brand-facebook.svg" alt="">
+                <img class="contact-icon" src="assets/icones/instagram-logo.svg" alt="">
+                <img class="contact-icon" src="assets/icones/brand-tiktok.svg" alt="">
+                <img class="contact-icon" src="assets/icones/linkedin-logo.svg" alt="">
+            </section>
+        </div>
+        <h2 class="section-title">Message</h2>
+        <form class="contact-form" action="contact" method="post">
+            <div class="contact-field">
+                <label for="nom"><strong>votre nom et prenom</strong></label>
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
             </div>
-        </details>
-        <details class="menu-dropdown">
-            <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="galerie.html">Galerie</a>
-                <a href="frise.html">Inventions futures</a>
+            <div class="contact-field">
+                <label for="email"><strong>votre e-mail</strong></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <p class="text-small-regular">Pour vous répondre — jamais transmis.</p>
             </div>
-        </details>
-        <a href="autre-projet.html">Autre projet</a>
-        <a href="about.html">À propos</a>
-        <a href="contact.html">Contact</a>
-        <a href="glossaire.html">Glossaire</a>
-    </nav>
-    <h1>Contact</h1>
-    <h2>E-mail</h2>
-    <img src="assets/icones/mail.svg" alt="">
-    <h3>sylvie.nguyen018@gmail.com</h3>
-
-    <h2>Numéro</h2>
-    <img src="assets/icones/phone.svg" alt="">
-    <h3>+33 6 21 75 68 88</h3>
-
-    <h2>Réseaux sociaux</h2>
-    <img src="assets/icones/brand-facebook.svg" alt="">
-    <img src="assets/icones/instagram-logo.svg" alt="">
-    <img src="assets/icones/brand-tiktok.svg" alt="">
-    <img src="assets/icones/linkedin-logo.svg" alt="">
-
-    <h2>Message</h2>
-    <form class="contact-form" action="contact" method="post">
-          <div class="contact-field">
-            <label for="nom"><strong>votre nom et prenom</strong></label>
-            <input type="text" id="nom" name="nom" autocomplete="name" required>
-          </div>
-    <div class="contact-field">
-            <label for="email"><strong>votre e-mail</strong></label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-            <p class="text-small-regular">Pour vous répondre — jamais transmis.</p>
-          </div>
-          <div class="contact-field">
-            <label for="message"><strong>Message</strong></label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-          </div>
-          <button class="action-button" type="submit">Envoyer</button>
-          <div class="contact-consent">
-    </form>
-    <footer>
-    
-        <h2>Urbainova</h2>
-        <h3><a href="contact.html">Contact</a></h3>
-        <p>sylvie.nguyen018@gmail.com</p>
-        <p>+33 6 21 75 88 68</p>
-        <h3>Réseaux sociaux</h3>
-                <img src="assets/icones/brand-facebook.svg" alt="">
-                <img src="assets/icones/brand-tiktok.svg" alt="">
-                <img src="assets/icones/instagram-logo.svg" alt="">
-                <img src="assets/icones/linkedin-logo.svg" alt="">
-        <h3><a href="about.html">À propos</a></h3>
-        <p>Nguyen Sylvie</p>
-        <p>BUT MMI, 1re année</p>
-        <img src="media/iut-nfc-logo-20251.webp" alt="">
-        <img src="media/logoblancbutmmi1.webp" alt="logo mmi">
-        <p>©2027 Nguyen Sylvie</p>
+            <div class="contact-field">
+                <label for="message"><strong>Message</strong></label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="action-button" type="submit">Envoyer</button>
+        </form>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <h2 class="footer-brand">Urbainova</h2>
+            <div class="footer-columns">
+                <section class="footer-column">
+                    <h2><a href="contact.html">Contact</a></h2>
+                    <p>sylvie.nguyen018@gmail.com</p>
+                    <p>+33 6 21 75 88 68</p>
+                </section>
+                <section class="footer-column">
+                    <h2>Réseaux sociaux</h2>
+                    <div class="footer-socials">
+                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                    </div>
+                </section>
+                <section class="footer-column">
+                    <h2><a href="about.html">À propos</a></h2>
+                    <p>Nguyen Sylvie</p>
+                    <p>BUT MMI, 1re année</p>
+                </section>
+            </div>
+            <div class="footer-logos">
+                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
+            </div>
+            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
+        </div>
     </footer>
 </body>
 </html>

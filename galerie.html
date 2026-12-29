@@ -1,139 +1,143 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
     <title>galerie</title>
 </head>
-<body>
-    <header>
-        <button type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
-            <img src="assets/icones/menu.svg" alt="">
-        </button>
-        <p>Urbainova</p>
+<body class="site-page">
+    <header class="site-header">
+            <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
+                <img src="assets/icones/menu.svg" alt="">
+            </button>
+            <a class="site-logo" href="index.html">Urbainova</a>
+            <span class="header-spacer" aria-hidden="true"></span>
     </header>
     <nav id="site-menu" popover aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <details class="menu-dropdown">
-            <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
-                <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
-                <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
-                <a href="articlefilm.html">L’inspiration des villes automatisées</a>
-                <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+            <a href="index.html">Accueil</a>
+            <details class="menu-dropdown">
+                <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
+                    <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
+                    <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
+                    <a href="articlefilm.html">L’inspiration des villes automatisées</a>
+                    <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="galerie.html">Galerie</a>
+                    <a href="frise.html">Inventions futures</a>
+                </div>
+            </details>
+            <a href="autre-projet.html">Autre projet</a>
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="glossaire.html">Glossaire</a>
+        </nav>
+    <main class="page-main gallery-page">
+        <h1 class="page-title">Galerie</h1>
+        <section class="gallery-grid">
+                <article class="gallery-card">
+                    <img src="media/affiche1.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>métropolis</h2>
+                        <p>la révolte des ouvriers dans une mégapole futuriste divisée en deux classes : les nantis vivant dans les hauteurs et les prolétaires esclaves des machines dans la ville souterraine</p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=240.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche2.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Dark City</h2>
+                        <p> Un homme se réveille sans mémoire dans une ville plongée dans une nuit permanente. Il découvre que des êtres mystérieux peuvent modifier l’architecture de la ville et les souvenirs de ses habitants. </p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=7165.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche3.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>The Matrix</h2>
+                        <p> Neo découvre que le monde dans lequel il vit est une simulation informatique créée par des machines intelligentes. Les humains ignorent que leur réalité est artificielle et contrôlée par un système informatique.</p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=19776.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche4.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Ghost in the Shell</h2>
+                        <p>Dans une métropole futuriste hyperconnectée, la major Motoko Kusanagi enquête sur un pirate informatique capable de manipuler les identités et les esprits.</p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=15254.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche5.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Minority Report</h2>
+                        <p>En 2054, Washington utilise un système capable de prévoir les meurtres avant qu’ils ne soient commis. Le policier John Anderton, chargé d’arrêter les futurs criminels.</p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=34917.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche6.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Altered Carbon</h2>
+                        <p>Dans un futur où la conscience humaine peut être transférée d’un corps à un autre, un ancien soldat revient à la vie pour résoudre un meurtre. La société est dominée par des technologies avancées et de fortes inégalités entre les classes sociales.</p>
+                        <a class="link-button" href="https://www.allocine.fr/series/ficheserie_gen_cserie=20198.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche7.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Black mirror</h2>
+                        <p>Un série d’anthologie présente des histoires indépendantes qui explorent les conséquences possibles des nouvelles technologies sur la société.</p>
+                        <a class="link-button" href="https://www.allocine.fr/series/ficheserie_gen_cserie=10855.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+                <article class="gallery-card">
+                    <img src="media/affiche8.webp" alt="">
+                    <div class="gallery-card-content">
+                        <h2>Interstella</h2>
+                        <p>Dans un futur proche où la Terre se meurt par manque de ressources et de nourriture, un ancien pilote de la NASA nommé Joseph Cooper est recruté pour une mission spatiale de la dernière chance</p>
+                        <a class="link-button" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html" target="_blank" rel="noopener noreferrer">en savoir plus</a>
+                    </div>
+                </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <h2 class="footer-brand">Urbainova</h2>
+            <div class="footer-columns">
+                <section class="footer-column">
+                    <h2><a href="contact.html">Contact</a></h2>
+                    <p>sylvie.nguyen018@gmail.com</p>
+                    <p>+33 6 21 75 88 68</p>
+                </section>
+                <section class="footer-column">
+                    <h2>Réseaux sociaux</h2>
+                    <div class="footer-socials">
+                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                    </div>
+                </section>
+                <section class="footer-column">
+                    <h2><a href="about.html">À propos</a></h2>
+                    <p>Nguyen Sylvie</p>
+                    <p>BUT MMI, 1re année</p>
+                </section>
             </div>
-        </details>
-        <details class="menu-dropdown">
-            <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="galerie.html">Galerie</a>
-                <a href="frise.html">Inventions futures</a>
+            <div class="footer-logos">
+                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
             </div>
-        </details>
-        <a href="autre-projet.html">Autre projet</a>
-        <a href="about.html">À propos</a>
-        <a href="contact.html">Contact</a>
-        <a href="glossaire.html">Glossaire</a>
-    </nav>
-    <h1>Galerie</h1>
-    <img src="media/affiche1.webp" alt="">
-    <h2>métropolis</h2>
-    <p>la révolte des ouvriers dans une mégapole futuriste divisée en deux classes : les nantis vivant dans les hauteurs et les prolétaires esclaves des machines dans la ville souterraine</p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=240.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    <img src="media/affiche2.webp" alt="">
-    <h2>Dark City</h2>
-    <p> Un homme se réveille sans mémoire dans une ville plongée dans une nuit permanente. Il découvre que des
-êtres mystérieux peuvent modifier l’architecture de la ville et les souvenirs de ses habitants. </p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=7165.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-
-    <h2>The Matrix</h2>
-    <img src="media/affiche3.webp" alt="">
-    <p> Neo découvre que le monde dans lequel il vit est une simulation informatique créée par des machines
-intelligentes. Les humains ignorent que leur réalité est artificielle et contrôlée par un système informatique.</p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=19776.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    
-    
-    <h2>Ghost in the Shell</h2>
-    <img src="media/affiche4.webp" alt="">
-    <p>Dans une métropole futuriste hyperconnectée, la major Motoko Kusanagi enquête sur un pirate
-informatique capable de manipuler les identités et les esprits.</p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=15254.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-   
-    
-    <h2>Minority Report</h2>
-    <img src="media/affiche5.webp" alt="">
-    <p>En 2054, Washington utilise un système capable de prévoir les meurtres avant qu’ils ne soient
-commis. Le policier John Anderton, chargé d’arrêter les futurs criminels.</p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=34917.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    
-    <h2>Altered Carbon</h2>
-    <img src="media/affiche6.webp" alt="">
-    <p>Dans un futur où la conscience humaine peut être transférée d’un corps à un autre, un ancien soldat
-revient à la vie pour résoudre un meurtre. La société est dominée par des technologies avancées et de fortes inégalités entre les classes sociales.</p>
-    <form action="https://www.allocine.fr/series/ficheserie_gen_cserie=20198.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    
-    <h2>Black mirror</h2>
-    <img src="media/affiche7.webp" alt="">
-    <p>Un série d’anthologie présente des histoires indépendantes qui explorent les conséquences possibles des
-nouvelles technologies sur la société.</p>
-    <form action="https://www.allocine.fr/series/ficheserie_gen_cserie=10855.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    
-    <h2>Interstella</h2>
-    <img src="media/affiche8.webp" alt="">
-    <p>Dans un futur proche où la Terre se meurt par manque de ressources et de nourriture, un ancien pilote de la
-NASA nommé Joseph Cooper est recruté pour une mission spatiale de la dernière chance</p>
-    <form action="https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html"
-          target="_blank"
-          rel="noopener noreferrer">
-        <button type="submit">en savoir plus</button>
-    </form>
-    
-    <footer>
-        <h2>Urbainova</h2>
-        <h3><a href="contact.html">Contact</a></h3>
-        <p>sylvie.nguyen018@gmail.com</p>
-        <p>+33 6 21 75 88 68</p>
-        <h3>Réseaux sociaux</h3>
-                <img src="assets/icones/brand-facebook.svg" alt="">
-                <img src="assets/icones/brand-tiktok.svg" alt="">
-                <img src="assets/icones/instagram-logo.svg" alt="">
-                <img src="assets/icones/linkedin-logo.svg" alt="">
-        <h3><a href="about.html">À propos</a></h3>
-        <p>Nguyen Sylvie</p>
-        <p>BUT MMI, 1re année</p>
-        <img src="media/iut-nfc-logo-20251.webp" alt="">
-        <img src="media/logoblancbutmmi1.webp" alt="logo mmi">
-        <p>©2027 Nguyen Sylvie</p>
+            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
+        </div>
     </footer>
 </body>
 </html>

@@ -1,110 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="CSS/style.css">
     <title>Frise chrologique</title>
 </head>
-<body>
-    <header>
-        <button type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
-            <img src="assets/icones/menu.svg" alt="">
-        </button>
-        <p>Urbainova</p>
+<body class="site-page">
+    <header class="site-header">
+            <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Ouvrir le menu">
+                <img src="assets/icones/menu.svg" alt="">
+            </button>
+            <a class="site-logo" href="index.html">Urbainova</a>
+            <span class="header-spacer" aria-hidden="true"></span>
     </header>
     <nav id="site-menu" popover aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <details class="menu-dropdown">
-            <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
-                <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
-                <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
-                <a href="articlefilm.html">L’inspiration des villes automatisées</a>
-                <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+        <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+            <a href="index.html">Accueil</a>
+            <details class="menu-dropdown">
+                <summary>Article <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="article-ville-automatisé.html">La vision d’une ville automatisée</a>
+                    <a href="article-ville-futur.html">L’évolution des villes dans le futur</a>
+                    <a href="article-question-ville-automatisé.html">Les villes du futur : progrès ou danger ?</a>
+                    <a href="articlefilm.html">L’inspiration des villes automatisées</a>
+                    <a href="articlelivre.html">Les villes automatisées dans la littérature</a>
+                </div>
+            </details>
+            <details class="menu-dropdown">
+                <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <div class="menu-dropdown-links">
+                    <a href="galerie.html">Galerie</a>
+                    <a href="frise.html">Inventions futures</a>
+                </div>
+            </details>
+            <a href="autre-projet.html">Autre projet</a>
+            <a href="about.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="glossaire.html">Glossaire</a>
+        </nav>
+    <main class="page-main inventions-page">
+        <h1 class="page-title">Inventions futures</h1>
+        <section class="timeline">
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item1-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>La machine d'Anticythère</h2>
+                        <h3 class="timeline-date">vers 150 à 100 av. J.-C.</h3>
+                        <p>Un mécanisme à engrenages capable de calculer des cycles astronomiques. Il ressemble à un ordinateur mécanique primitif.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item2-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>La machine à vapeur antique</h2>
+                        <h3 class="timeline-date">Ier siècle après J.-C.</h3>
+                        <p>L’éolipyle de Héron d’Alexandrie utilisait la vapeur pour faire tourner une sphère. C’était un ancêtre des machines à vapeur.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item3-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>La locomotive à vapeur</h2>
+                        <h3 class="timeline-date">XVIIIe-XIXe siècles</h3>
+                        <p>Un engin ferroviaire propulsé par un moteur fonctionnant à la vapeur d’eau.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item5-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>Photographie</h2>
+                        <h3 class="timeline-date">1826</h3>
+                        <p>Inventée par le Français Nicéphore Niépce, elle permet de capturer et de conserver des images grâce à la lumière.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item6-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>La télévision</h2>
+                        <h3 class="timeline-date">1920–1950</h3>
+                        <p>Un mécanisme à engrenages capable de calculer des cycles astronomiques. Il ressemble à un ordinateur mécanique primitif.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item7-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>Les satellites et la conquête spatiale</h2>
+                        <h3 class="timeline-date">1957–1969</h3>
+                        <p>L’humanité envoie ses premiers satellites dans l’espace et pose le pied sur la Lune en 1969.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item8-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>Ordinateur et téléphone mobile</h2>
+                        <h3 class="timeline-date">1970-1990</h3>
+                        <p>La technologie devient accessible au grand public et facilite la communication.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item9-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>L'intelligence artificielle</h2>
+                        <h3 class="timeline-date">1956-2026</h3>
+                        <p>Des systèmes capables de générer du texte et des images, de programmer, de reconnaître des objets et d'aider à résoudre des problèmes.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item10-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>Les robots humanoïdes</h2>
+                        <h3 class="timeline-date">1973-2026</h3>
+                        <p>Des robots capables de marcher et d’effectuer certaines tâches humaines.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="timeline-item">
+                <div class="timeline-content">
+                    <img class="timeline-image" src="media/item11-invention-futur.webp" alt="">
+                    <div class="timeline-text">
+                        <h2>Les taxis volants</h2>
+                        <h3 class="timeline-date">Depuis 2010</h3>
+                        <p>Des véhicules électriques capables de décoller et d’atterrir verticalement, encore en développement.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <h2 class="footer-brand">Urbainova</h2>
+            <div class="footer-columns">
+                <section class="footer-column">
+                    <h2><a href="contact.html">Contact</a></h2>
+                    <a>sylvie.nguyen018@gmail.com</a>
+                    <a>+33 6 21 75 88 68</a>
+                </section>
+                <section class="footer-column">
+                    <h2>Réseaux sociaux</h2>
+                    <div class="footer-socials">
+                        <img src="assets/icones/brand-facebook.svg" alt="Facebook">
+                        <img src="assets/icones/brand-tiktok.svg" alt="TikTok">
+                        <img src="assets/icones/instagram-logo.svg" alt="Instagram">
+                        <img src="assets/icones/linkedin-logo.svg" alt="LinkedIn">
+                    </div>
+                </section>
+                <section class="footer-column">
+                    <h2><a href="about.html">À propos</a></h2>
+                    <p>Nguyen Sylvie</p>
+                    <p>BUT MMI, 1re année</p>
+                </section>
             </div>
-        </details>
-        <details class="menu-dropdown">
-            <summary>Liste <img src="assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
-            <div class="menu-dropdown-links">
-                <a href="galerie.html">Galerie</a>
-                <a href="frise.html">Inventions futures</a>
+            <div class="footer-logos">
+                <img src="media/iut-nfc-logo-20251.webp" alt="IUT Nord Franche-Comté">
+                <img src="media/logoblancbutmmi1.webp" alt="BUT MMI">
             </div>
-        </details>
-        <a href="autre-projet.html">Autre projet</a>
-        <a href="about.html">À propos</a>
-        <a href="contact.html">Contact</a>
-        <a href="glossaire.html">Glossaire</a>
-    </nav>
-    <h1>Inventions futures</h1>
-
-    <img src="media/item1-invention-futur.webp" alt="">
-    <h2>La machine d'Anticythère</h2>
-    <h3>vers 150 à 100 av. J.-C.</h3>
-    <p>Un mécanisme à engrenages capable de calculer des cycles astronomiques. Il ressemble à un ordinateur mécanique primitif.</p>
-    
-    <img src="media/item2-invention-futur.webp" alt="">
-    <h2>La machine à vapeur antique</h2>
-    <h3>Ier siècle après J.-C.</h3>
-    <p>L’éolipyle de Héron d’Alexandrie utilisait la vapeur pour faire tourner une sphère. C’était un ancêtre des machines à vapeur.</p>
-
-    <img src="media/item3-invention-futur.webp" alt="">
-    <h2>La locomotive à vapeur</h2>
-    <h3>XVIIIe-XIXe siècles</h3>
-    <p>Un engin ferroviaire propulsé par un moteur fonctionnant à la vapeur d’eau.</p>
-
-    <img src="media/item5-invention-futur.webp" alt="">
-    <h2>Photographie</h2>
-    <h3>1826</h3>
-    <p>Inventée par le Français Nicéphore Niépce, elle permet de capturer et de conserver des images grâce à la lumière.</p>
-
-    <img src="media/item6-invention-futur.webp" alt="">
-    <h2>La télévision</h2>
-    <h3>1920–1950</h3>
-    <p>Un mécanisme à engrenages capable de calculer des cycles astronomiques. Il ressemble à un ordinateur mécanique primitif.</p>
-
-    <img src="media/item7-invention-futur.webp" alt="">
-    <h2>Les satellites et la conquête spatiale</h2>
-    <h3>1957–1969</h3>
-    <p>L’humanité envoie ses premiers satellites dans l’espace et pose le pied sur la Lune en 1969.</p>
-
-    <img src="media/item8-invention-futur.webp" alt="">
-    <h2>Ordinateur et téléphone mobile</h2>
-    <h3>1970-1990</h3>
-    <p>La technologie devient accessible au grand public et facilite la communication.</p>
-
-    <img src="media/item9-invention-futur.webp" alt="">
-    <h2>L'intelligence artificielle</h2>
-    <h3>1956-2026</h3>
-    <p>Des systèmes capables de générer du texte et des images, de programmer, de reconnaître des objets et d'aider à résoudre des problèmes.</p>
-
-    <img src="media/item10-invention-futur.webp" alt="">
-    <h2>Les robots humanoïdes</h2>
-    <h3>1973-2026</h3>
-    <p>Des robots capables de marcher et d’effectuer certaines tâches humaines.</p>
-
-    <img src="media/item11-invention-futur.webp" alt="">
-    <h2>Les taxis volants</h2>
-    <h3>Depuis 2010</h3>
-    <p>Des véhicules électriques capables de décoller et d’atterrir verticalement, encore en développement.</p>
-
-    <footer>
-        <h2>Urbainova</h2>
-        <h3><a href="contact.html">Contact</a></h3>
-        <a>sylvie.nguyen018@gmail.com</a>
-        <a>+33 6 21 75 88 68</a>
-        <h3>Réseaux sociaux</h3>
-                <img src="assets/icones/brand-facebook.svg" alt="">
-                <img src="assets/icones/brand-tiktok.svg" alt="">
-                <img src="assets/icones/instagram-logo.svg" alt="">
-                <img src="assets/icones/linkedin-logo.svg" alt="">
-        <h3><a href="about.html">À propos</a></h3>
-        <p>Nguyen Sylvie</p>
-        <p>BUT MMI, 1re année</p>
-        <img src="media/iut-nfc-logo-20251.webp" alt="">
-        <img src="media/logoblancbutmmi1.webp" alt="logo mmi">
-        <p>©2027 Nguyen Sylvie</p>
+            <p class="footer-copyright">©2027 Nguyen Sylvie</p>
+        </div>
     </footer>
 </body>
 </html>
