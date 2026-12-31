@@ -15,6 +15,7 @@ J’ai intégré les textes, les images et les icônes dans les fichiers HTML. J
 ## Le bilingue
 
 ## Le CSS
+j'ai d'abord commencer par mettre mes variables pour mon site. j'ai demander à l'iA de l'aide sur les variables, le choix, quelle variable utiliser. puis j'ai mis tout mes variable sur le code. pour la mise en page de mon site, j'ai plus utiliser l'IA pour me faire le CSS, j'ai aussi demander des modifications plus précis et rectifier les erreurs.
 
 ## L’accessibilité
 
