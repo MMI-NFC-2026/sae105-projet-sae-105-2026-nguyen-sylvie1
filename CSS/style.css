@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --color-black: #000000;
   --color-primary: #269beb;
   --color-secondary: #2bc619;
@@ -51,6 +51,8 @@
   --header-height: 76px;
   --radius-small: 2px;
   --shadow-card: 0 2px 10px rgba(17, 24, 39, .08);
+  --border-width-medium: 0.25rem;
+  --radius-xl: 1.25rem;
 }
 
 @font-face {
@@ -929,8 +931,8 @@ textarea:focus-visible, summary:focus-visible {
 
 
 .faq-page {
-  --faq-card-radius: 1.25rem;
-  --faq-card-border: 4px;
+  --faq-card-radius: var(--radius-xl);
+  --faq-card-border: var(--border-width-medium);
   --faq-question-height: 6.5rem;
   width: min(100%, var(--reading-width));
   margin-inline: auto;
