@@ -26,4 +26,10 @@ codex m'a modifier mon code CSS et Html, le résultat était plutot bon mais il 
 
 j'ai aussi demander de faire des modifications sur les pages par exemple changement de couleur sur les boutons ou des couleurs de texte tout en mentionnant les variable à utiliser
 
+31/12/2026
+
+outils utiliser : gemini 
+
+J'ai demander à gémini de générer un prompts sur mes demandes pour mon site. J'ai demander un pompts pour que un autre IA puisse coder et faire un codage sur le changement de langue. il ma donner un fichier mais il manquait de ressources ou de sources pour que l'ia puisse servir de ces sources pour pas avoir de incompréhension. donc j'ai modifier le fichier en ajoutant et en modifant la demandes ainsi il ma donner un prompts convenable
+
 ## Le journal
