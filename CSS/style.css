@@ -298,6 +298,7 @@ textarea:focus-visible, summary:focus-visible {
   width: var(--icon-size);
   height: var(--icon-size);
   filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
 }
 
 #site-menu details[open] summary img {
@@ -311,6 +312,50 @@ textarea:focus-visible, summary:focus-visible {
   padding-top: var(--space-5);
   font-size: var(--text-lg);
   font-weight: var(--weight-bold);
+}
+
+#site-menu .menu-dropdown[open] .menu-dropdown-links {
+  animation: menu-links-reveal 0.3s ease both;
+}
+
+@keyframes menu-links-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--space-2)));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@supports selector(details::details-content) {
+  #site-menu .menu-dropdown::details-content {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--space-2)));
+    transition: opacity 0.3s ease, transform 0.3s ease,
+      content-visibility 0.3s allow-discrete;
+  }
+
+  #site-menu .menu-dropdown[open]::details-content {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  #site-menu .menu-dropdown[open] .menu-dropdown-links {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #site-menu summary img,
+  #site-menu .menu-dropdown::details-content {
+    transition: none;
+  }
+
+  #site-menu .menu-dropdown[open] .menu-dropdown-links {
+    animation: none;
+  }
 }
 
 #site-menu a:hover {
