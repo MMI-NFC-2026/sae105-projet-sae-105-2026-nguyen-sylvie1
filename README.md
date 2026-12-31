@@ -1,7 +1,7 @@
 # Projet individuel — Futur antérieur
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : Nguyen Sylvie
+- **Groupe** : B1
 - **URL du site** :
 - **URL du dépôt** :
 - **URL Figma** :
