@@ -510,26 +510,60 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
   min-width: 0;
 }
 
-.home-card > h2, .gallery-card h2 {
+.home-card > h2 {
   margin-bottom: var(--space-8);
   padding-bottom: var(--space-2);
   border-bottom: var(--border-width) solid var(--color-line);
   font-size: var(--text-lg);
 }
 
-.home-card > img, .gallery-card > img {
+.home-card > img {
   width: 100%;
   height: var(--image-height);
   object-fit: cover;
 }
 
-.home-card-content, .gallery-card-content {
+.home-card-content {
   padding-top: var(--space-4);
 }
 
-.gallery-card h2 {
-  margin-top: var(--space-4);
-  margin-bottom: var(--space-4);
+.gallery-page .gallery-card {
+  display: flex;
+  flex-direction: column;
+  border: var(--border-width-thin) solid var(--color-border-strong);
+}
+
+.gallery-page .gallery-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.gallery-page .gallery-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: var(--spacing-25) var(--spacing-16);
+  background-color: var(--color-surface-default);
+}
+
+.gallery-page .gallery-card-content h2 {
+  margin: 0 0 var(--spacing-10);
+  padding: 0;
+  border: 0;
+  font-size: var(--font-size-lg);
+}
+
+.gallery-page .gallery-card-content p {
+  margin: 0;
+}
+
+.gallery-page .gallery-card-content .link-button {
+  align-self: flex-end;
+  margin-top: var(--spacing-16);
 }
 
 .link-button, .action-button {
@@ -657,39 +691,62 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
   margin: var(--space-8) 0;
 }
 
-.timeline {
-  gap: var(--space-4);
+.inventions-page .timeline {
+  width: min(100%, var(--content-width));
+  padding-inline: var(--page-gutter);
+  gap: var(--spacing-16);
+  align-items: start;
+  container-type: inline-size;
 }
 
-.timeline-item {
-  padding: var(--timeline-top) var(--space-4) var(--timeline-bottom);
-  background: var(--color-green);
-  clip-path: polygon(0 0, 50% 5%, 100% 0, 100% 94%, 50% 100%, 0 94%);
+.inventions-page .timeline-item {
+  --timeline-notch: min(32cqw, 9.5rem);
+  --timeline-tip: min(38cqw, 11.5rem);
+  padding: calc(var(--timeline-notch) + var(--spacing-30)) 0
+    calc(var(--timeline-tip) + var(--space-1));
+  background-color: var(--color-secondary);
+  clip-path: polygon(0 0, 50% var(--timeline-notch), 100% 0,
+    100% calc(100% - var(--timeline-tip)), 50% 100%,
+    0 calc(100% - var(--timeline-tip)));
 }
 
-.timeline-content {
-  padding: var(--space-4);
-  background: var(--color-surface);
+.inventions-page .timeline-item > h2 {
+  width: 90%;
+  margin: 0 auto var(--spacing-16);
+  color: var(--color-text-reverse);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  text-align: center;
 }
 
-.timeline-image {
+.inventions-page .timeline-content {
+  width: 77%;
+  margin-inline: auto;
+  padding: 0;
+  background-color: var(--color-surface-secondary);
+  color: var(--color-text-primary);
+}
+
+.inventions-page .timeline-image {
   width: 100%;
-  height: var(--image-height);
+  height: auto;
+  aspect-ratio: 1.72;
   object-fit: cover;
 }
 
-.timeline-text h2 {
-  margin: var(--space-4) 0 var(--space-2);
-  font-size: var(--text-lg);
+.inventions-page .timeline-text {
+  padding: var(--spacing-10);
 }
 
-.timeline-date {
-  margin-bottom: var(--space-3);
-  color: var(--color-focus);
-  font-size: var(--text-xs);
+.inventions-page .timeline-date {
+  margin-bottom: var(--spacing-10);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--weight-medium);
 }
 
-.timeline-text p {
+.inventions-page .timeline-text p {
   margin: 0;
 }
 
@@ -877,15 +934,14 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
     gap: var(--space-12) var(--space-8);
   }
 
-  .timeline-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-    gap: var(--space-6);
-    align-items: center;
+  .inventions-page .timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-12) var(--space-8);
   }
 
-  .timeline-text h2 {
-    margin-top: 0;
+  .inventions-page .timeline-item {
+    --timeline-notch: min(calc((100cqw - var(--space-8)) * 0.16), 9.5rem);
+    --timeline-tip: min(calc((100cqw - var(--space-8)) * 0.19), 11.5rem);
   }
 
   .footer-columns {
