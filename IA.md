@@ -32,4 +32,10 @@ outils utiliser : gemini
 
 J'ai demander à gémini de générer un prompts sur mes demandes pour mon site. J'ai demander un pompts pour que un autre IA puisse coder et faire un codage sur le changement de langue. il ma donner un fichier mais il manquait de ressources ou de sources pour que l'ia puisse servir de ces sources pour pas avoir de incompréhension. donc j'ai modifier le fichier en ajoutant et en modifant la demandes ainsi il ma donner un prompts convenable
 
+01/01/2027
+
+outils utiliser : codex
+
+J'ai demander à l'ia de faire un compte rendu de l'accessibilité de mon site internet, il m'a relever des défauts au niveaux du contraste des couleurs et proposer des corrections à apporter sur mon site. alors j'ai retenu quelque défauts à propos des couleur que j'ai relever pour que je corrige moi meme. Puis j'ai demander à Codex de rapporte les modification pour que le site soir plus performant et accessible.
+
 ## Le journal

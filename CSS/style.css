@@ -186,9 +186,25 @@ p {
 }
 
 a:focus-visible, button:focus-visible, input:focus-visible,
-textarea:focus-visible, summary:focus-visible {
+textarea:focus-visible, select:focus-visible, summary:focus-visible {
   outline: var(--focus-width) solid var(--color-focus);
-  outline-offset: var(--space-1);
+  outline-offset: var(--space-2);
+  box-shadow: 0 0 0 var(--focus-width) var(--color-text-reverse);
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 10;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-surface-default);
+  color: var(--color-text-primary);
+  transform: translateY(calc(-100% - var(--space-12)));
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 .site-header {
@@ -562,7 +578,7 @@ textarea:focus-visible, summary:focus-visible {
 }
 
 .link-button:focus-visible, .action-button:focus-visible {
-  outline: var(--focus-width) solid var(--color-primary);
+  outline: var(--focus-width) solid var(--color-focus);
   outline-offset: var(--spacing-10);
 }
 
@@ -986,7 +1002,7 @@ textarea:focus-visible, summary:focus-visible {
 }
 
 .faq-page .faq-card summary:focus-visible {
-  outline: 3px solid var(--color-primary);
+  outline: var(--focus-width) solid var(--color-focus);
   outline-offset: var(--spacing-10);
 }
 

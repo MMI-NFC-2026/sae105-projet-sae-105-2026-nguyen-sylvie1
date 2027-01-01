@@ -4,14 +4,15 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../CSS/style.css">
-        <title>Home</title>
+        <title>Urbainova — Automated cities</title>
         <link rel="alternate" hreflang="fr" href="../fr/index.html">
         <link rel="alternate" hreflang="en" href="../en/index.html">
     </head>
     <body class="site-page">
+        <a class="skip-link" href="#main-content">Skip to main content</a>
         <header class="site-header">
             <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Open menu">
-                <img src="../assets/icones/menu.svg" alt="">
+                <img src="../assets/icones/menu.svg" alt="" width="24" height="24">
             </button>
             <a class="site-logo" href="index.html">Urbainova</a>
             <span class="header-spacer" aria-hidden="true"></span>
@@ -19,11 +20,11 @@
         <nav id="site-menu" popover aria-label="Main navigation">
             <div class="menu-heading">
                 <span>MENU</span>
-                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu"><img src="../assets/icones/x.svg" alt=""></button>
+                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu"><img src="../assets/icones/x.svg" alt="" width="24" height="24"></button>
             </div>
             <a href="index.html">Home</a>
             <details class="menu-dropdown">
-                <summary>Articles <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <summary>Articles <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true" width="24" height="24"></summary>
                 <div class="menu-dropdown-links">
                     <a href="article-ville-automatisé.html">A vision of an automated city</a>
                     <a href="article-ville-futur.html">The future evolution of cities</a>
@@ -33,7 +34,7 @@
                 </div>
             </details>
             <details class="menu-dropdown">
-                <summary>Explore <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <summary>Explore <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true" width="24" height="24"></summary>
                 <div class="menu-dropdown-links">
                     <a href="galerie.html">Gallery</a>
                     <a href="frise.html">Future inventions</a>
@@ -45,14 +46,14 @@
             <a href="glossaire.html">Glossary</a>
             <a href="FAQ.html">FAQ</a>
             <div class="menu-language" role="group" aria-label="Choose language">
-                <a href="../fr/index.html" lang="fr" hreflang="fr" onclick="document.cookie = 'nf_lang=fr; path=/; Max-Age=31536000; SameSite=Strict'">FR</a>
+                <a href="../fr/index.html" lang="fr" hreflang="fr" aria-label="Français" onclick="document.cookie = 'nf_lang=fr; path=/; Max-Age=31536000; SameSite=Strict'">FR</a>
                 <span class="menu-language-divider" aria-hidden="true"></span>
-                <a href="../en/index.html" lang="en" hreflang="en" aria-current="page" onclick="document.cookie = 'nf_lang=en; path=/; Max-Age=31536000; SameSite=Strict'">EN</a>
+                <a href="../en/index.html" lang="en" hreflang="en" aria-label="English" aria-current="page" onclick="document.cookie = 'nf_lang=en; path=/; Max-Age=31536000; SameSite=Strict'">EN</a>
             </div>
         </nav>
-        <main class="page-main">
+        <main class="page-main" id="main-content" tabindex="-1">
             <section class="home-hero">
-                <img src="../media/image-accueil.webp" alt="">
+                <img src="../media/image-accueil.webp" alt="" width="786" height="1406" fetchpriority="high">
                 <div class="home-hero-content">
                     <h1>Automated cities</h1>
                 </div>
@@ -60,47 +61,47 @@
             <section class="home-intro">
                 <p>We explore the future perfect through the automation of urban spaces, imagining how new technologies such as artificial intelligence and autonomous transport will have transformed our daily lives.</p>
                 <p>The aim is to discover how these connected environments work, their benefits for the environment and quality of life, and their limitations, particularly around safety and personal data protection. Through this site, we explore future possibilities and consider the role technology will have played in building tomorrow's cities.</p>
-                <img class="image-illustration" src="../media/image-accueil2.webp" alt="">
+                <img class="image-illustration" src="../media/image-accueil2.webp" alt="Illustration of a city connected to digital services and a drone" width="638" height="652" loading="lazy" decoding="async">
             </section>
             <section class="home-article-list">
                 <article class="home-card">
                     <h2>A vision of an automated city</h2>
-                    <img src="../media/image-accueil3.webp" alt="">
+                    <img src="../media/image-accueil3.webp" alt="Tram running through a modern urban district" width="388" height="478" loading="lazy" decoding="async">
                     <div class="home-card-content">
                         <p>What if your city could think and act on its own? Discover how artificial intelligence and smart technologies could transform our daily lives.</p>
-                        <a class="link-button" href="article-ville-automatisé.html">Read the article</a>
+                        <a class="link-button" href="article-ville-automatisé.html" aria-label="Read the article — A vision of an automated city">Read the article</a>
                     </div>
                 </article>
                 <article class="home-card">
                     <h2>The future evolution of cities</h2>
-                    <img src="../media/image-accueil4.webp" alt="">
+                    <img src="../media/image-accueil4.webp" alt="Nighttime street lined with illuminated skyscrapers" width="350" height="508" loading="lazy" decoding="async">
                     <div class="home-card-content">
                         <p>From autonomous transport to smart services, what will life look like in 2050? Explore the changes that could revolutionize our cities.</p>
-                        <a class="link-button" href="article-ville-futur.html">Read the article</a>
+                        <a class="link-button" href="article-ville-futur.html" aria-label="Read the article — The future evolution of cities">Read the article</a>
                     </div>
                 </article>
                 <article class="home-card">
                     <h2>Cities of the future: progress or danger?</h2>
-                    <img src="../media/image-accueil5.webp" alt="">
+                    <img src="../media/image-accueil5.webp" alt="Phone in front of connected-service and artificial-intelligence symbols" width="350" height="500" loading="lazy" decoding="async">
                     <div class="home-card-content">
                         <p>Is a smarter world necessarily a better one? Discover the major challenges ahead, from progress to surveillance and safety.</p>
-                        <a class="link-button" href="article-question-ville-automatisé.html">Read the article</a>
+                        <a class="link-button" href="article-question-ville-automatisé.html" aria-label="Read the article — Cities of the future: progress or danger?">Read the article</a>
                     </div>
                 </article>
                 <article class="home-card">
                     <h2>The inspiration behind automated cities</h2>
-                    <img src="../media/image-accueil6.webp" alt="">
+                    <img src="../media/image-accueil6.webp" alt="Skyscrapers in a futuristic city with illuminated screens" width="356" height="510" loading="lazy" decoding="async">
                     <div class="home-card-content">
                         <p>What if the cities of science fiction became real? Discover how fictional worlds warn us about possible future dangers.</p>
-                        <a class="link-button" href="articlefilm.html">Read the article</a>
+                        <a class="link-button" href="articlefilm.html" aria-label="Read the article — The inspiration behind automated cities">Read the article</a>
                     </div>
                 </article>
                 <article class="home-card">
                     <h2>Automated cities in literature</h2>
-                    <img src="../media/image-accueil7.webp" alt="">
+                    <img src="../media/image-accueil7.webp" alt="Shared bicycles on a brightly lit street at night" width="358" height="506" loading="lazy" decoding="async">
                     <div class="home-card-content">
                         <p>Does technology make us freer or more dependent? Dive into the world of Neuromancer.</p>
-                        <a class="link-button" href="articlelivre.html">Read the article</a>
+                        <a class="link-button" href="articlelivre.html" aria-label="Read the article — Automated cities in literature">Read the article</a>
                     </div>
                 </article>
             </section>
@@ -117,10 +118,10 @@
                     <section class="footer-column">
                         <h2>Social media</h2>
                         <div class="footer-socials">
-                            <a href="https://www.facebook.com/sylvie.nguyen.3557" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="../assets/icones/brand-facebook.svg" alt="Facebook"></a>
-                            <a href="https://www.tiktok.com/@astradally?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok"><img src="../assets/icones/brand-tiktok.svg" alt="TikTok"></a>
-                            <a href="https://www.instagram.com/sylvie.pk?knvt=OXczOG15YjZlZ2M2&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="../assets/icones/instagram-logo.svg" alt="Instagram"></a>
-                            <a href="https://www.linkedin.com/in/sylvie-nguyen-8aaab7385/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on LinkedIn"><img src="../assets/icones/linkedin-logo.svg" alt="LinkedIn"></a>
+                            <a href="https://www.facebook.com/sylvie.nguyen.3557" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="../assets/icones/brand-facebook.svg" alt="Facebook" width="24" height="24"></a>
+                            <a href="https://www.tiktok.com/@astradally?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok"><img src="../assets/icones/brand-tiktok.svg" alt="TikTok" width="24" height="24"></a>
+                            <a href="https://www.instagram.com/sylvie.pk?knvt=OXczOG15YjZlZ2M2&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="../assets/icones/instagram-logo.svg" alt="Instagram" width="32" height="32"></a>
+                            <a href="https://www.linkedin.com/in/sylvie-nguyen-8aaab7385/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on LinkedIn"><img src="../assets/icones/linkedin-logo.svg" alt="LinkedIn" width="32" height="32"></a>
                         </div>
                     </section>
                     <section class="footer-column">
@@ -130,8 +131,8 @@
                     </section>
                 </div>
                 <div class="footer-logos">
-                    <img src="../media/iut-nfc-logo-20251.webp" alt="Nord Franche-Comté University Institute of Technology">
-                    <img src="../media/logoblancbutmmi1.webp" alt="BUT MMI">
+                    <img src="../media/iut-nfc-logo-20251.webp" alt="Nord Franche-Comté University Institute of Technology" width="458" height="90" loading="lazy" decoding="async">
+                    <img src="../media/logoblancbutmmi1.webp" alt="BUT MMI" width="200" height="144" loading="lazy" decoding="async">
                 </div>
                 <p class="footer-copyright">©2027 Nguyen Sylvie · <a href="Mentions-legales.html">Legal notices</a></p>
             </div>

@@ -4,14 +4,15 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="../CSS/style.css">
-        <title>Gallery</title>
+        <title>Urbainova — Gallery</title>
         <link rel="alternate" hreflang="fr" href="../fr/galerie.html">
         <link rel="alternate" hreflang="en" href="../en/galerie.html">
     </head>
     <body class="site-page">
+        <a class="skip-link" href="#main-content">Skip to main content</a>
         <header class="site-header">
             <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Open menu">
-                <img src="../assets/icones/menu.svg" alt="">
+                <img src="../assets/icones/menu.svg" alt="" width="24" height="24">
             </button>
             <a class="site-logo" href="index.html">Urbainova</a>
             <span class="header-spacer" aria-hidden="true"></span>
@@ -19,11 +20,11 @@
         <nav id="site-menu" popover aria-label="Main navigation">
             <div class="menu-heading">
                 <span>MENU</span>
-                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu"><img src="../assets/icones/x.svg" alt=""></button>
+                <button class="menu-dismiss" type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Close menu"><img src="../assets/icones/x.svg" alt="" width="24" height="24"></button>
             </div>
             <a href="index.html">Home</a>
             <details class="menu-dropdown">
-                <summary>Articles <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <summary>Articles <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true" width="24" height="24"></summary>
                 <div class="menu-dropdown-links">
                     <a href="article-ville-automatisé.html">A vision of an automated city</a>
                     <a href="article-ville-futur.html">The future evolution of cities</a>
@@ -33,7 +34,7 @@
                 </div>
             </details>
             <details class="menu-dropdown">
-                <summary>Explore <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true"></summary>
+                <summary>Explore <img src="../assets/icones/chevron-right.svg" alt="" aria-hidden="true" width="24" height="24"></summary>
                 <div class="menu-dropdown-links">
                     <a href="galerie.html">Gallery</a>
                     <a href="frise.html">Future inventions</a>
@@ -45,76 +46,76 @@
             <a href="glossaire.html">Glossary</a>
             <a href="FAQ.html">FAQ</a>
             <div class="menu-language" role="group" aria-label="Choose language">
-                <a href="../fr/galerie.html" lang="fr" hreflang="fr" onclick="document.cookie = 'nf_lang=fr; path=/; Max-Age=31536000; SameSite=Strict'">FR</a>
+                <a href="../fr/galerie.html" lang="fr" hreflang="fr" aria-label="Français" onclick="document.cookie = 'nf_lang=fr; path=/; Max-Age=31536000; SameSite=Strict'">FR</a>
                 <span class="menu-language-divider" aria-hidden="true"></span>
-                <a href="../en/galerie.html" lang="en" hreflang="en" aria-current="page" onclick="document.cookie = 'nf_lang=en; path=/; Max-Age=31536000; SameSite=Strict'">EN</a>
+                <a href="../en/galerie.html" lang="en" hreflang="en" aria-label="English" aria-current="page" onclick="document.cookie = 'nf_lang=en; path=/; Max-Age=31536000; SameSite=Strict'">EN</a>
             </div>
         </nav>
-        <main class="page-main gallery-page">
+        <main class="page-main gallery-page" id="main-content" tabindex="-1">
             <h1 class="page-title">Gallery</h1>
             <section class="gallery-grid">
                 <article class="gallery-card">
-                    <img src="../media/affiche1.webp" alt="">
+                    <img src="../media/affiche1.webp" alt="Poster for Metropolis" width="238" height="336">
                     <div class="gallery-card-content">
                         <h2>Metropolis</h2>
                         <p>A workers' revolt in a futuristic metropolis divided into two classes, with the wealthy living high above and workers enslaved by machines underground.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=240.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=240.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Metropolis">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche2.webp" alt="">
+                    <img src="../media/affiche2.webp" alt="Poster for Dark City" width="274" height="426" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Dark City</h2>
                         <p> A man wakes up without his memory in a city locked in perpetual night. He discovers that mysterious beings can change the city's architecture and its inhabitants' memories. </p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=7165.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=7165.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Dark City">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche3.webp" alt="">
+                    <img src="../media/affiche3.webp" alt="Poster for The Matrix" width="298" height="404" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>The Matrix</h2>
                         <p> Neo discovers that his world is a computer simulation created by intelligent machines. Humans are unaware that their reality is artificial and controlled by a computer system.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=19776.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=19776.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — The Matrix">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche4.webp" alt="">
+                    <img src="../media/affiche4.webp" alt="Poster for Ghost in the Shell" width="284" height="404" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Ghost in the Shell</h2>
                         <p>In a hyperconnected futuristic metropolis, Major Motoko Kusanagi investigates a hacker capable of manipulating identities and minds.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=15254.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=15254.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Ghost in the Shell">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche5.webp" alt="">
+                    <img src="../media/affiche5.webp" alt="Poster for Minority Report" width="286" height="380" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Minority Report</h2>
                         <p>In 2054, Washington uses a system that can predict murders before they happen. Police officer John Anderton is responsible for arresting the future perpetrators.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=34917.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=34917.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Minority Report">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche6.webp" alt="">
+                    <img src="../media/affiche6.webp" alt="Poster for Altered Carbon" width="308" height="456" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Altered Carbon</h2>
                         <p>In a future where human consciousness can be transferred between bodies, a former soldier comes back to life to solve a murder. Advanced technology and stark class inequalities dominate society.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/series/ficheserie_gen_cserie=20198.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/series/ficheserie_gen_cserie=20198.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Altered Carbon">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche7.webp" alt="">
+                    <img src="../media/affiche7.webp" alt="Poster for Black Mirror" width="292" height="434" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Black Mirror</h2>
                         <p>An anthology series presents standalone stories exploring the possible consequences of new technologies for society.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/series/ficheserie_gen_cserie=10855.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/series/ficheserie_gen_cserie=10855.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Black Mirror">Learn more</a>
                     </div>
                 </article>
                 <article class="gallery-card">
-                    <img src="../media/affiche8.webp" alt="">
+                    <img src="../media/affiche8.webp" alt="Poster for Interstellar" width="302" height="410" loading="lazy" decoding="async">
                     <div class="gallery-card-content">
                         <h2>Interstellar</h2>
                         <p>In a near future where Earth is dying from a shortage of resources and food, former NASA pilot Joseph Cooper is recruited for a last-chance space mission.</p>
-                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html" target="_blank" rel="noopener noreferrer">Learn more</a>
+                        <a class="link-button button-neutral" href="https://www.allocine.fr/film/fichefilm_gen_cfilm=114782.html" target="_blank" rel="noopener noreferrer" aria-label="Learn more — Interstellar">Learn more</a>
                     </div>
                 </article>
             </section>
@@ -131,10 +132,10 @@
                     <section class="footer-column">
                         <h2>Social media</h2>
                         <div class="footer-socials">
-                            <a href="https://www.facebook.com/sylvie.nguyen.3557" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="../assets/icones/brand-facebook.svg" alt="Facebook"></a>
-                            <a href="https://www.tiktok.com/@astradally?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok"><img src="../assets/icones/brand-tiktok.svg" alt="TikTok"></a>
-                            <a href="https://www.instagram.com/sylvie.pk?knvt=OXczOG15YjZlZ2M2&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="../assets/icones/instagram-logo.svg" alt="Instagram"></a>
-                            <a href="https://www.linkedin.com/in/sylvie-nguyen-8aaab7385/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on LinkedIn"><img src="../assets/icones/linkedin-logo.svg" alt="LinkedIn"></a>
+                            <a href="https://www.facebook.com/sylvie.nguyen.3557" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"><img src="../assets/icones/brand-facebook.svg" alt="Facebook" width="24" height="24"></a>
+                            <a href="https://www.tiktok.com/@astradally?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok"><img src="../assets/icones/brand-tiktok.svg" alt="TikTok" width="24" height="24"></a>
+                            <a href="https://www.instagram.com/sylvie.pk?knvt=OXczOG15YjZlZ2M2&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="../assets/icones/instagram-logo.svg" alt="Instagram" width="32" height="32"></a>
+                            <a href="https://www.linkedin.com/in/sylvie-nguyen-8aaab7385/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on LinkedIn"><img src="../assets/icones/linkedin-logo.svg" alt="LinkedIn" width="32" height="32"></a>
                         </div>
                     </section>
                     <section class="footer-column">
@@ -144,8 +145,8 @@
                     </section>
                 </div>
                 <div class="footer-logos">
-                    <img src="../media/iut-nfc-logo-20251.webp" alt="Nord Franche-Comté University Institute of Technology">
-                    <img src="../media/logoblancbutmmi1.webp" alt="BUT MMI">
+                    <img src="../media/iut-nfc-logo-20251.webp" alt="Nord Franche-Comté University Institute of Technology" width="458" height="90" loading="lazy" decoding="async">
+                    <img src="../media/logoblancbutmmi1.webp" alt="BUT MMI" width="200" height="144" loading="lazy" decoding="async">
                 </div>
                 <p class="footer-copyright">©2027 Nguyen Sylvie · <a href="Mentions-legales.html">Legal notices</a></p>
             </div>

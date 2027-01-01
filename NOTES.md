@@ -21,6 +21,10 @@ j'ai d'abord commencer par mettre mes variables pour mon site. j'ai demander à 
 
 ## L’accessibilité
 
+J'ai commencer par vérifier les choix de couleur si les couleurs convenait au personne qui sont atteint de daltonisme.
+J'ai essayer de faire en sorte que les boutons puisse être ressortie et capter l'attention de l'utilisateur.
+
+
 ## Le poids des pages
 
 ## Le JavaScript
