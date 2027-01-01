@@ -22,9 +22,10 @@ j'ai d'abord commencer par mettre mes variables pour mon site. j'ai demander à 
 ## L’accessibilité
 
 J'ai commencer par vérifier les choix de couleur si les couleurs convenait au personne qui sont atteint de daltonisme.
-J'ai essayer de faire en sorte que les boutons puisse être ressortie et capter l'attention de l'utilisateur. le plus difficile c'était de faire en sorte que les couleurs doit correspondre au règle de WCAG AA, donc changer mes couleurs
-
+J'ai essayer de faire en sorte que les boutons puisse être ressortie et capter l'attention de l'utilisateur Mais aucun ne me convenait donc j'ai changer la sctructure des boutons. le plus difficile c'était de faire en sorte que les couleurs doit correspondre au règle de WCAG AA, donc changer mes couleurs. 
 
 ## Le poids des pages
+
+J'ai demander à l'ia combien était le poids des pages, il m'a donner les chiffre et ma conseiller de faire des modification sur certain fichier qui prener plus de poid. J'ai valider puis j'ai corriger.
 
 ## Le JavaScript
