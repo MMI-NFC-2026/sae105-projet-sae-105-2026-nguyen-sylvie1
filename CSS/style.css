@@ -1152,15 +1152,15 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
   }
 }
 
-.faq-page .faq-contact {
+.faq-page .faq-contact, .about-page .faq-contact {
   margin: var(--spacing-60) var(--spacing-10) 0;
 }
 
-.faq-page .faq-contact p {
+.faq-page .faq-contact p, .about-page .faq-contact p {
   margin-bottom: var(--spacing-24);
 }
 
-.faq-page .faq-contact .link-button {
+.faq-page .faq-contact .link-button, .about-page .faq-contact .link-button {
   border-radius: 0;
 }
 
