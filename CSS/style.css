@@ -138,7 +138,8 @@ body {
   --image-height: clamp(12rem, 45vw, 24rem);
   --card-gap: var(--space-16);
   --glossary-rule-width: 13rem;
-  --footer-logo-width: 9rem;
+  --footer-logo-width: 12rem;
+  --footer-logo-mmi-width: 6rem;
   --radius: var(--radius-small);
   --border-width: 1px;
   --focus-width: 3px;
@@ -664,6 +665,15 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
   object-fit: cover;
 }
 
+.article-page .article-book-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  margin: 0 0 var(--space-16);
+}
+
 .article-copy .video-container {
   position: relative;
   width: 100%;
@@ -935,8 +945,15 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 }
 
 .footer-logos img {
-  width: min(40%, var(--footer-logo-width));
   height: auto;
+}
+
+.footer-logos img[src$="iut-nfc-logo-20251.webp"] {
+  width: min(55%, var(--footer-logo-width));
+}
+
+.footer-logos img[src$="logoblancbutmmi1.webp"] {
+  width: min(28%, var(--footer-logo-mmi-width));
 }
 
 .footer-copyright {
@@ -977,13 +994,13 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 .mentions-legales {
   width: min(100%, var(--reading-width));
   margin-inline: auto;
-  padding: var(--spacing-30) var(--page-gutter) var(--spacing-80);
+  padding: var(--spacing-60) var(--page-gutter);
   background: var(--color-surface-default);
   color: var(--color-text-primary);
 }
 
 .mentions-legales h1 {
-  margin-bottom: var(--spacing-40);
+  margin-bottom: var(--spacing-60);
   font-family: var(--font-family-primary), sans-serif;
   font-size: var(--text-title);
   font-weight: var(--weight-bold);
@@ -991,7 +1008,7 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 }
 
 .mentions-legales section + section {
-  margin-top: var(--spacing-40);
+  margin-top: var(--spacing-60);
 }
 
 .mentions-legales h2 {
@@ -1014,21 +1031,6 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 .mentions-legales a {
   color: var(--color-primary);
   text-decoration: underline;
-}
-
-@media (max-width: 40rem) {
-  .mentions-legales {
-    padding-top: var(--spacing-24);
-    padding-bottom: var(--spacing-40);
-  }
-
-  .mentions-legales h1 {
-    margin-bottom: var(--spacing-24);
-  }
-
-  .mentions-legales section + section {
-    margin-top: var(--spacing-24);
-  }
 }
 
 
@@ -1186,6 +1188,127 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: var(--spacing-24);
   }
+}
+
+.glossary-page, .projects-page, .contact-page, .about-page {
+  padding-block: var(--spacing-60);
+}
+
+.glossary-page > .page-title,
+.projects-page > .page-title,
+.contact-page > .page-title,
+.about-page > .page-title {
+  margin-bottom: var(--spacing-60);
+}
+
+.contact-page .contact-details {
+  gap: var(--spacing-60);
+}
+
+.contact-page > .section-title {
+  margin-top: var(--spacing-60);
+}
+
+.about-page .about-section > .section-title {
+  margin-top: 0;
+}
+
+.about-page .about-section + .about-section {
+  margin-top: var(--spacing-60);
+}
+
+.about-page .faq-contact {
+  margin-top: var(--spacing-60);
+}
+
+.home-intro {
+  padding-block: var(--spacing-60);
+}
+
+.home-intro p {
+  margin: 0;
+}
+
+.home-intro p + p {
+  margin-top: var(--spacing-60);
+}
+
+.home-intro .image-illustration {
+  margin: var(--spacing-60) auto 0;
+}
+
+.home-article-list {
+  row-gap: var(--spacing-60);
+  padding-bottom: var(--spacing-60);
+}
+
+.home-card > h2 {
+  margin-bottom: var(--spacing-60);
+}
+
+.article-page.article-spaced {
+  padding-block: var(--spacing-60);
+}
+
+.article-spaced .article-heading {
+  margin-bottom: var(--spacing-60);
+}
+
+.article-spaced .article-heading > :last-child {
+  margin-bottom: 0;
+}
+
+.article-spaced .article-copy {
+  display: flow-root;
+}
+
+.article-spaced .article-copy > p,
+.article-spaced .article-copy > .image-article {
+  margin: 0;
+}
+
+.article-spaced .article-copy > p + p {
+  margin-top: var(--spacing-24);
+}
+
+.article-spaced .article-copy > * + .image-article,
+.article-spaced .article-copy > .image-article + p,
+.article-spaced .article-copy > .video-container,
+.article-vision .article-copy > p:nth-of-type(5),
+.article-future .article-copy > p:nth-of-type(6),
+.article-film .article-copy > p + p {
+  margin-top: var(--spacing-60);
+}
+
+.article-spaced .article-copy > .video-container {
+  margin-bottom: 0;
+}
+
+.article-spaced > .article-author {
+  margin: var(--spacing-60) 0 0;
+}
+
+.article-spaced > .article-cta {
+  margin-top: var(--spacing-60);
+}
+
+.article-book .article-copy > p:nth-of-type(3),
+.article-book .article-copy > p:nth-of-type(5) {
+  margin-top: var(--spacing-60);
+}
+
+.gallery-page > .page-title,
+.inventions-page > .page-title {
+  margin-block: var(--spacing-60);
+}
+
+.gallery-page .gallery-grid {
+  row-gap: var(--spacing-60);
+  padding-bottom: var(--spacing-60);
+}
+
+.inventions-page .timeline {
+  padding-bottom: var(--spacing-60);
 }
 
 
