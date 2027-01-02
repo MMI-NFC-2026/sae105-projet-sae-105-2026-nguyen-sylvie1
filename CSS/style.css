@@ -1340,3 +1340,39 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
   height: 1.375rem;
   background: currentColor;
 }
+
+/* Espacements extérieurs des pages */
+.site-page > .site-header {
+  padding-block-start: var(--spacing-50);
+  padding-inline: var(--spacing-24);
+}
+
+.site-page > main.page-main {
+  --page-gutter: var(--spacing-24);
+  padding: var(--spacing-50) var(--spacing-24);
+}
+
+.site-page > main.page-main > .article-page {
+  padding: 0;
+}
+
+.site-page > main.page-main > .gallery-grid,
+.site-page > main.page-main > .timeline {
+  padding-inline: 0;
+  padding-bottom: 0;
+}
+
+.site-page > .gallery-page > .page-title,
+.site-page > .inventions-page > .page-title {
+  margin-top: 0;
+}
+
+/* Le visuel d’accueil reste bord à bord. */
+.site-page > main.page-main:has(.home-hero) {
+  padding: 0;
+}
+
+.site-page > .site-footer {
+  padding-inline: var(--spacing-24);
+  padding-block-end: var(--spacing-50);
+}
